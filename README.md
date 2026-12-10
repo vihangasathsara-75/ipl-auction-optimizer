@@ -73,5 +73,5 @@ ipl-auction-optimizer/
 
 ## Data sources
 
-- [Cricsheet](https://cricsheet.org/) - ball-by-ball IPL data (to be added)
+- [Cricsheet](https://cricsheet.org/) - ball-by-ball IPL match data. Cricsheet match data is licensed under the [Open Data Commons Attribution License (ODC-By) 1.0](https://opendatacommons.org/licenses/by/1.0/).
 - Auction prices - source to be added
