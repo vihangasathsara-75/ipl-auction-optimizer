@@ -8,6 +8,8 @@
 #     so it is marked "country not checked" (shown in the review file)
 #   - for initial + surname matches the role has to fit the balls the id has (bowler bowled, batter batted)
 # Anything else is left out, with the reason written in data/processed/league_match_review.csv. No guessing.
+# Some of the unsure ones were checked by hand later, see the manual checks at the bottom.
+import os
 import pandas as pd
 
 REG = "data/raw/register/"
@@ -117,6 +119,35 @@ for i in players.index[players["cricsheet_id"].isna()]:
     })
 
 review = pd.DataFrame(review)
+
+# keep the rows of players this script matched on an earlier run, so the review file stays complete
+if os.path.exists("data/processed/league_match_review.csv"):
+    old_review = pd.read_csv("data/processed/league_match_review.csv")
+    old_review = old_review[old_review["outcome"].isin(["matched", "matched (manual)"]) & ~old_review["name"].isin(review["name"])]
+    review = pd.concat([old_review.drop(columns=[c for c in old_review.columns if c.startswith("manual_")], errors="ignore"), review], ignore_index=True)
+
+# manual checks (15 Dec 2026): the unsure names were checked by hand against profiles
+# (cricinfo id in the register, date of birth, team). data/manual/league_manual_matches.csv
+# has the decision, the reason and the source for each one. Only "accept" rows are linked.
+manual = pd.read_csv("data/manual/league_manual_matches.csv")
+review["manual_decision"] = review["name"].map(dict(zip(manual["name"], manual["decision"]))).fillna("")
+review["manual_reason"] = review["name"].map(dict(zip(manual["name"], manual["reason"]))).fillna("")
+review["manual_source"] = review["name"].map(dict(zip(manual["name"], manual["source_url"]))).fillna("")
+for _, m in manual[manual["decision"] == "accept"].iterrows():
+    idx = players.index[players["name"] == m["name"]]
+    if len(idx) != 1 or pd.notna(players.at[idx[0], "cricsheet_id"]):
+        continue
+    if m["cricsheet_id"] in used:
+        print("manual id already used, skipped:", m["name"])
+        continue
+    i = idx[0]
+    players.at[i, "cricsheet_id"] = m["cricsheet_id"]
+    players.at[i, "match_method"] = "league manual"
+    used.add(m["cricsheet_id"])
+    review.loc[review["name"] == m["name"], "outcome"] = "matched (manual)"
+    review.loc[review["name"] == m["name"], "id"] = m["cricsheet_id"]
+print("manual matches linked:", (players["match_method"] == "league manual").sum())
+
 review.to_csv("data/processed/league_match_review.csv", index=False)
 players.to_csv("data/processed/players_2027.csv", index=False)
 
