@@ -19,6 +19,7 @@ Stage 1 (data collection and cleaning) is mostly done. The model is not started 
 - [x] Match player names to Cricsheet ids
 - [x] Clean T20 international data (2020 onwards)
 - [x] Add role tags (death bowler, powerplay bowler, finisher, batting position)
+- [x] Add more Cricsheet T20 leagues (BBL, SA20, SMAT, T20 Blast, PSL, CPL, ILT20, MLC, LPL, BPL) so more of the auction pool has data
 
 **Stage 2 - Exploratory data analysis**
 - [ ] Batting and bowling performance
@@ -58,6 +59,10 @@ Stage 1 (data collection and cleaning) is mostly done. The model is not started 
 - Powerplay bowler: at least 120 powerplay balls (overs 1-6) and at least 35% of his balls in the powerplay.
 - Finisher: at least 120 death-over balls faced and at least 35% of his balls faced in the death overs, not counting tail-enders.
 - Retention prices come from the official IPL retained players list.
+- Extra T20 leagues (2020 onwards) are used too, with a weight per ball in the rating scores: 1.0 for BBL and SA20 (strong leagues with many international players), 0.5 for SMAT, T20 Blast, PSL, CPL, ILT20, MLC, LPL and BPL (weaker or less international, SMAT is Indian domestic cricket). IPL balls and the T20I balls vs the top 8 are 1.0. These weights are my own choice.
+- The Hundred is not used. It has 5-ball overs, so the powerplay (overs 1-6) and death (overs 16-20) phases do not mean the same thing.
+- The 120 ball minimum and the death / powerplay / finisher tags use real ball counts. The weights are only used for the rating scores, and the shrinking of small samples uses the weighted balls.
+- Players are matched to the league data by name only if the name belongs to one person in the whole Cricsheet register (and Indian players must have SMAT or India T20I balls). If I was not sure, the player is left out and listed in data/processed/league_match_review.csv.
 
 ## Project structure (planned)
 
@@ -87,6 +92,7 @@ ipl-auction-optimizer/
 ## Data sources
 
 - [Cricsheet](https://cricsheet.org/) - ball-by-ball IPL and T20 international match data, and the player register used for name matching. Cricsheet data is licensed under the [Open Data Commons Attribution License (ODC-By) 1.0](https://opendatacommons.org/licenses/by/1.0/).
+- Cricsheet men's T20 league data (same site and same ODC-By 1.0 licence): [Big Bash League](https://cricsheet.org/downloads/bbl_male_json.zip), [SA20](https://cricsheet.org/downloads/sat_male_json.zip), [Syed Mushtaq Ali Trophy](https://cricsheet.org/downloads/sma_male_json.zip), [T20 Blast](https://cricsheet.org/downloads/ntb_male_json.zip), [PSL](https://cricsheet.org/downloads/psl_male_json.zip), [CPL](https://cricsheet.org/downloads/cpl_male_json.zip), [ILT20](https://cricsheet.org/downloads/ilt_male_json.zip), [Major League Cricket](https://cricsheet.org/downloads/mlc_male_json.zip), [Lanka Premier League](https://cricsheet.org/downloads/lpl_male_json.zip), [Bangladesh Premier League](https://cricsheet.org/downloads/bpl_male_json.zip). The Hundred file was downloaded only to check its format and is not used. Data gap: the SMAT file has no matches in 2020 or 2025, and only 44, 39 and 8 matches in 2022, 2023 and 2024, so SMAT is patchy.
 - [Official IPL website](https://www.iplt20.com/) - 2027 auction player list (roles, countries, base prices) and the retained players list (retention prices).
 - [ESPNcricinfo IPL 2027 squads](https://www.cricinfo.com/series/ipl-2027-1559293/squads) - roles for 56 retained players that were missing a role.
 - Wikipedia player pages - country for 13 overseas retained players (the "National side" in the info box).
