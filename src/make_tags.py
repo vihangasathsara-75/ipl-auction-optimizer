@@ -3,6 +3,11 @@
 # is one of the ICC men's T20I top 8 teams. IPL and T20I balls are added together (equal weight).
 # The old IPL-only tags are kept with an ipl_ prefix so we can compare.
 #
+# Added 14 Dec 2026: the extra Cricsheet T20 leagues (BBL, SA20, SMAT, Blast, PSL, CPL, ILT20, MLC, LPL, BPL)
+# are added too (made by src/clean_leagues.py). Here every league ball counts as ONE real ball, because the
+# tag cutoffs are about real ball counts. The league weights (1.0 / 0.5) are only used in the rating
+# scores in notebook 03. League balls are not filtered by opposition (no top 8 rule for leagues).
+#
 # ICC men's T20I team rankings, top 8 (rank date 04 December 2026):
 #   1 England, 2 India, 3 Australia, 4 New Zealand, 5 South Africa, 6 Pakistan, 7 West Indies, 8 Bangladesh
 #   source: https://www.icc-cricket.com/rankings/team-rankings/mens/t20i
@@ -110,8 +115,14 @@ t20_d = t20_d[~t20_d["super_over"]].copy()
 ipl_d["match_id"] = "ipl_" + ipl_d["match_id"].astype(str)
 t20_d["match_id"] = "t20_" + t20_d["match_id"].astype(str)
 
+# extra leagues (real ball counts, no weights here)
+lg_d = add_ids(pd.read_csv("data/processed/league_deliveries_2020_2026.csv"))
+lg_d = lg_d[~lg_d["super_over"]].copy()
+lg_d["match_id"] = "lg_" + lg_d["match_id"].astype(str)
+
 ipl_pos = batting_positions(ipl_d)
 t20_pos = batting_positions(t20_d)
+lg_pos = batting_positions(lg_d)
 
 # T20I filter: keep a ball only if the other team is top 8.
 # For batting the opposition is the bowling team, for bowling it is the batting team.
@@ -128,11 +139,12 @@ t20_pos_kept = t20_pos.merge(keep, on=["match_id", "innings"])
 ipl = make_tags(ipl_d, ipl_pos)
 
 # ---- combined ----
-# bowling columns come from IPL + T20I balls where the batting team is top 8
-# batting columns come from IPL + T20I balls where the bowling team is top 8
-bowl_balls = pd.concat([ipl_d, t20_bowl], ignore_index=True)
-bat_balls = pd.concat([ipl_d, t20_bat], ignore_index=True)
-comb_pos = pd.concat([ipl_pos, t20_pos_kept], ignore_index=True)
+# bowling columns come from IPL + league + T20I balls where the batting team is top 8
+# batting columns come from IPL + league + T20I balls where the bowling team is top 8
+bowl_balls = pd.concat([ipl_d, lg_d, t20_bowl], ignore_index=True)
+bat_balls = pd.concat([ipl_d, lg_d, t20_bat], ignore_index=True)
+comb_pos = pd.concat([ipl_pos, lg_pos, t20_pos_kept], ignore_index=True)
+print("league balls added (no super over):", len(lg_d))
 
 combined = make_tags(bowl_balls, comb_pos)
 bat_part = make_tags(bat_balls, comb_pos)
@@ -168,7 +180,7 @@ for c in ["usual_bat_bucket", "ipl_usual_bat_bucket"]:
 players.to_csv("data/processed/players_2027.csv", index=False)
 
 # ---- report ----
-print("\ntag counts in the 2027 list:   IPL only -> IPL + T20I vs top 8")
+print("\ntag counts in the 2027 list:   IPL only -> IPL + leagues + T20I vs top 8")
 for c in ["death_bowler", "powerplay_bowler", "finisher"]:
     gained = players[players[c] & ~players["ipl_" + c]]["name"].tolist()
     lost = players[~players[c] & players["ipl_" + c]]["name"].tolist()
