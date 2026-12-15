@@ -2,3 +2,4 @@ pandas
 pulp>=4
 jupyter
 highspy
+streamlit

@@ -108,3 +108,10 @@ ipl-auction-optimizer/
 ## Findings so far
 
 - Squad optimizer v1 (notebook 05): the squad minimums never bind for the real retained squads, because every team already meets them with its retained players. The budget only binds for Gujarat Titans (8.75 cr). Each team is solved separately against the full pool, so the picks overlap between teams, for example Blessing Muzarabani is picked by all 10 teams.
+
+## Run the dashboard
+
+Install the requirements, then start the app:
+
+    pip install -r requirements.txt
+    streamlit run app.py
