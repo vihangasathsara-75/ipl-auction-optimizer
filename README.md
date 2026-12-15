@@ -6,7 +6,7 @@ I'm using Python and PuLP, and only real public data (sources are credited below
 
 ## Status
 
-Stage 1 (data collection and cleaning) is mostly done. The model is not started yet.
+All 6 stages are done: data cleaning, EDA, player ratings, the price model and squad optimizer, the Streamlit dashboard, and the 2026 backtest in notebook 06. The notebooks can be opened in Colab (see "How to check this project" below).
 
 ## Plan
 
@@ -64,35 +64,49 @@ Stage 1 (data collection and cleaning) is mostly done. The model is not started 
 - The 120 ball minimum and the death / powerplay / finisher tags use real ball counts. The weights are only used for the rating scores, and the shrinking of small samples uses the weighted balls.
 - Players are matched to the league data by name only if the name belongs to one person in the whole Cricsheet register (and Indian players must have SMAT or India T20I balls). If I was not sure, the player is left out and listed in data/processed/league_match_review.csv.
 
-## Project structure (planned)
+## Project structure
 
 ```
 ipl-auction-optimizer/
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── raw/          (not in the repo, notebook 01 downloads it in Colab)
+│   ├── manual/       (hand collected files, e.g. the 2026 auction results)
+│   └── processed/    (only the files needed to run notebooks 02-06 and the dashboard)
 ├── notebooks/
 │   ├── 01_data_cleaning.ipynb
-│   ├── 02_exploratory_analysis.ipynb
+│   ├── 02_eda.ipynb
 │   ├── 03_player_ratings.ipynb
 │   ├── 04_price_model.ipynb
 │   ├── 05_squad_optimizer.ipynb
-│   ├── 06_evaluation.ipynb
-│   └── 04_optimizer_results.ipynb
+│   └── 06_evaluation.ipynb
 ├── src/
-│   ├── data_processing.py
-│   ├── performance_scoring.py
-│   ├── player_valuation.py
-│   ├── squad_optimizer.py
-│   ├── squad_evaluation.py
+│   ├── download_data.py, clean_t20i.py, clean_leagues.py
+│   ├── build_player_table.py, match_names.py, match_league_players.py
+│   ├── fill_roles.py, check_players.py, make_tags.py, match_auction_2026.py
 │   ├── optimizer.py
 │   └── ratings.py
-├── dashboard/
-│   └── app.py
+├── app.py            (Streamlit dashboard)
 ├── results/
 ├── requirements.txt
 └── README.md
 ```
+
+## How to check this project
+
+- **Read on GitHub:** open the notebooks in the `notebooks/` folder. GitHub shows the saved outputs, so you don't need to run anything.
+- **Run in Colab:** click a badge below. The first cell only does something in Colab: it clones this repo, installs PuLP and HiGHS if needed, and for notebook 01 downloads the raw Cricsheet files. Then use Runtime > Run all.
+- **Run the dashboard:** see "Run the dashboard" below. Live dashboard: (link will be added after deploying)
+
+| Notebook | Colab |
+|---|---|
+| [01 - Data cleaning](notebooks/01_data_cleaning.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/01_data_cleaning.ipynb) |
+| [02 - EDA](notebooks/02_eda.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/02_eda.ipynb) |
+| [03 - Player ratings](notebooks/03_player_ratings.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/03_player_ratings.ipynb) |
+| [04 - Price model](notebooks/04_price_model.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/04_price_model.ipynb) |
+| [05 - Squad optimizer](notebooks/05_squad_optimizer.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/05_squad_optimizer.ipynb) |
+| [06 - Evaluation (2026 backtest)](notebooks/06_evaluation.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vihangasathsara-75/ipl-auction-optimizer/blob/main/notebooks/06_evaluation.ipynb) |
+
+The processed data the notebooks need is in `data/processed/`. The big ball-by-ball files are stored gzipped (`.csv.gz`) to keep the repo small, and pandas reads them directly. The raw Cricsheet files are not in the repo.
 
 ## Data sources
 
