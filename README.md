@@ -104,3 +104,7 @@ ipl-auction-optimizer/
   - Wikipedia, [List of 2026 Indian Premier League personnel changes](https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes) - used to check the sold players.
   - Unsold players list: [Outlook India](https://www.outlookindia.com/sports/cricket/indian-premier-league-2026-mini-auction-sold-unsold-players-list), checked against [Wisden](https://www.wisden.com/series/ipl-2026/cricket-news/ipl-2026-auction-complete-list-of-players-unsold) and [The Economic Times](https://economictimes.indiatimes.com/news/new-updates/ipl-auction-2026-players-list-check-full-team-wise-sold-and-unsold-players-list-with-price/articleshow/126031646.cms).
   - [Official TATA IPL 2026 auction list (PDF)](https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf) - country, role and reserve price.
+
+## Findings so far
+
+- Squad optimizer v1 (notebook 05): the squad minimums never bind for the real retained squads, because every team already meets them with its retained players. The budget only binds for Gujarat Titans (8.75 cr). Each team is solved separately against the full pool, so the picks overlap between teams, for example Blessing Muzarabani is picked by all 10 teams.
