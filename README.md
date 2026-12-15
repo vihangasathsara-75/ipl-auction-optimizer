@@ -76,6 +76,7 @@ ipl-auction-optimizer/
 │   ├── 02_exploratory_analysis.ipynb
 │   ├── 03_player_ratings.ipynb
 │   ├── 04_price_model.ipynb
+│   ├── 05_squad_optimizer.ipynb
 │   └── 04_optimizer_results.ipynb
 ├── src/
 │   ├── data_processing.py

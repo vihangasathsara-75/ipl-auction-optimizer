@@ -1,4 +1,4 @@
 pandas
-pulp
+pulp>=4
 jupyter
-matplotlib
+highspy
