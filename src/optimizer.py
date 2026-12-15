@@ -43,8 +43,8 @@ def load_data():
     return pool, retained
 
 
-def solve_team(team, budget, pool, retained, max_buys=None, max_overseas=None):
-    # returns (status, retained squad of the team, bought players)
+def solve_team(team, budget, pool, retained, max_buys=None, max_overseas=None, mins=MINS):
+    # returns (status, retained squad of the team, bought players). mins={} = no squad minimums
     ret = retained[retained.team == team]
     if max_buys is None:
         max_buys = 25 - len(ret)
@@ -57,7 +57,7 @@ def solve_team(team, budget, pool, retained, max_buys=None, max_overseas=None):
     prob += pulp.lpSum(x.values()) <= max_buys
     prob += pulp.lpSum(x[i] for i in pool.index if pool.overseas[i]) <= max_overseas
     prob += pulp.lpSum(pool.cost_cr[i] * x[i] for i in pool.index) <= budget + 1e-6
-    for k, need in MINS.items():
+    for k, need in mins.items():
         have = int(ret[k].sum())
         if have < need:
             prob += pulp.lpSum(x[i] for i in pool.index if pool[k][i]) >= need - have

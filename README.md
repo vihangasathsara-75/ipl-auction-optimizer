@@ -77,13 +77,16 @@ ipl-auction-optimizer/
 │   ├── 03_player_ratings.ipynb
 │   ├── 04_price_model.ipynb
 │   ├── 05_squad_optimizer.ipynb
+│   ├── 06_evaluation.ipynb
 │   └── 04_optimizer_results.ipynb
 ├── src/
 │   ├── data_processing.py
 │   ├── performance_scoring.py
 │   ├── player_valuation.py
 │   ├── squad_optimizer.py
-│   └── squad_evaluation.py
+│   ├── squad_evaluation.py
+│   ├── optimizer.py
+│   └── ratings.py
 ├── dashboard/
 │   └── app.py
 ├── results/
@@ -115,3 +118,15 @@ Install the requirements, then start the app:
 
     pip install -r requirements.txt
     streamlit run app.py
+
+## Evaluation
+
+In notebook 06 I did a backtest on the 2026 auction. I picked for each team using only data from before the auction, then checked how those players did in IPL 2026.
+
+- The optimizer's picks rated about the same as the real buys (mean season rating 54.55 vs 54.13).
+- Fewer of the optimizer's picks played enough balls to get a season rating (28% vs 35%).
+- The optimizer likes cheap unsold players at their reserve price, and a lot of them barely played in 2026.
+- Each team is solved on its own from the same pool, so the picks overlap a lot. There are only 16 different players across the 75 picks.
+- The samples are small. Only 28 of the 156 auction players got a season rating.
+
+So on this one season, the optimizer did not clearly beat the teams' real choices.
