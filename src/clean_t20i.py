@@ -8,7 +8,7 @@ import os
 import pandas as pd
 
 # Cricsheet men's T20I JSON, downloaded from https://cricsheet.org/downloads/ (t20s_male_json.zip) and unzipped
-RAW_DIR = "/workspace/cricket-reels/data/t20/t20s_male"
+RAW_DIR = "data/raw/t20s_male"   # Cricsheet t20s_male_json.zip, unzipped
 OUT_DIR = "data/processed"
 
 files = sorted(glob.glob(os.path.join(RAW_DIR, "*.json")))

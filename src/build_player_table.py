@@ -1,7 +1,7 @@
 """Build the player table for the IPL 2027 auction.
 
 Sources are the official iplt20.com auction and retained lists, saved as files on my computer
-(folder /workspace/cricket-reels/data/ipl, from an earlier project):
+(folder data/raw/ipl_lists/, copied there by hand from an earlier project):
 - auction_2027_pool_full.csv : auction pool (country, specialism, reserve price)
 - iplt20_2027_ret.html       : retained players by team (* = overseas)
 - auction_2025_sold.csv, auction_2026_sold.csv : used only to fill country and
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pandas as pd
 
-SRC = Path("/workspace/cricket-reels/data/ipl")
+SRC = Path("data/raw/ipl_lists")   # official IPL list files, copied here by hand
 OUT = Path(__file__).resolve().parent.parent / "data" / "processed" / "players_2027.csv"
 
 TEAMS = ["Chennai Super Kings", "Delhi Capitals", "Gujarat Titans",

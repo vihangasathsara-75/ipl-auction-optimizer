@@ -1,0 +1,467 @@
+name,country,overseas,primary_role,status,price_cr,team,source,cricsheet_id,match_method,role_source,ipl_death_bowler,ipl_powerplay_bowler,ipl_finisher,ipl_avg_bat_pos,ipl_bat_innings,ipl_usual_bat_bucket,death_bowler,powerplay_bowler,finisher,avg_bat_pos,bat_innings,usual_bat_bucket
+Bevon Jacobs,New Zealand,True,Batter,auction_pool,2.0,,auction_2027_pool_full.csv,972f217b,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.44,25,middle
+Daryl Mitchell,New Zealand,True,Batter,auction_pool,2.0,,auction_2027_pool_full.csv,eade4650,exact,auction_2027_pool_full.csv,False,False,False,4.2,15,middle,True,False,False,4.32,125,middle
+Jake Fraser-McGurk,Australia,True,Batter,auction_pool,2.0,,auction_2027_pool_full.csv,9b6e1b3f,exact,auction_2027_pool_full.csv,False,False,False,1.6,15,opener,False,False,False,2.85,98,opener
+Karun Nair,India,False,Batter,auction_pool,0.75,,auction_2027_pool_full.csv,944533a5,exact,auction_2027_pool_full.csv,False,False,False,3.2,15,top,False,False,False,3.17,36,top
+Pathum Nissanka,Sri Lanka,True,Batter,auction_pool,0.75,,auction_2027_pool_full.csv,8ee36b18,exact,auction_2027_pool_full.csv,False,False,False,1.2,10,opener,False,False,False,1.14,118,opener
+Shimron Hetmyer,West Indies,True,Batter,auction_pool,2.0,,auction_2027_pool_full.csv,48a1d7b7,initial+surname,auction_2027_pool_full.csv,False,False,True,5.53,81,middle,False,False,False,4.84,276,middle
+Sineth Jayawardena,Sri Lanka,True,Batter,auction_pool,0.75,,auction_2027_pool_full.csv,e4bf3570,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.75,4,
+Ben Stokes,England,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,e087956b,exact,auction_2027_pool_full.csv,False,False,False,2.09,11,opener,False,False,False,3.53,30,middle
+Deepak Hooda,India,False,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,73ad96ed,initial+surname,auction_2027_pool_full.csv,False,False,False,4.68,56,middle,False,False,False,4.71,77,middle
+Dian Forrester,South Africa,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,23393635,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,True,5.76,25,middle
+Duan Jansen,South Africa,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,8dc152d1,exact,auction_2027_pool_full.csv,False,False,False,,0,,True,True,False,8.25,16,lower
+Nathan Smith,New Zealand,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,05b1aef8,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,True,True,False,7.69,13,lower
+Rachin Ravindra,New Zealand,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,ba5e1069,exact,auction_2027_pool_full.csv,False,False,False,1.5,18,opener,False,False,False,2.77,73,opener
+Shamar Springer,West Indies,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,4175d211,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,True,False,False,7.62,21,lower
+Wanindu Hasaranga,Sri Lanka,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,a97c8ec2,exact,auction_2027_pool_full.csv,False,False,False,7.68,19,lower,False,False,True,6.46,155,lower
+Connor Esterhuizen,South Africa,True,Wicketkeeper,auction_pool,0.75,,auction_2027_pool_full.csv,ef9acbcc,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.39,31,middle
+Kusal Mendis,Sri Lanka,True,Wicketkeeper,auction_pool,1.0,,auction_2027_pool_full.csv,5d1e7582,exact,auction_2027_pool_full.csv,False,False,False,3.0,1,,False,False,False,2.42,139,opener
+Rahul Tripathi,India,False,Wicketkeeper,auction_pool,0.75,,auction_2027_pool_full.csv,77255a9e,initial+surname,auction_2027_pool_full.csv,False,False,False,3.17,65,top,False,False,False,3.11,76,top
+Shai Hope,West Indies,True,Wicketkeeper,auction_pool,2.0,,auction_2027_pool_full.csv,1fc6ef83,exact,auction_2027_pool_full.csv,False,False,False,3.78,9,middle,False,False,False,2.73,184,top
+Akash Deep,India,False,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,0a67aec0,exact,auction_2027_pool_full.csv,False,True,False,9.6,5,tail,True,True,False,9.18,11,tail
+Anrich Nortje,South Africa,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,acdc62f5,exact,auction_2027_pool_full.csv,True,True,False,9.94,18,tail,True,False,False,9.86,43,tail
+Avesh Khan,India,False,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,eef2536f,exact,auction_2027_pool_full.csv,True,False,False,9.82,17,tail,True,True,False,9.38,29,tail
+Deepak Chahar,India,False,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,23eeb873,initial+surname,auction_2027_pool_full.csv,False,True,False,9.14,14,tail,False,True,False,8.5,26,tail
+Jaydev Unadkat,India,False,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,1e66c162,exact,auction_2027_pool_full.csv,False,True,False,9.25,16,tail,True,True,False,8.76,33,tail
+Matheesha Pathirana,Sri Lanka,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,64839cb3,initial+surname,auction_2027_pool_full.csv,True,False,False,,0,,True,False,False,10.29,17,tail
+Trent Boult,New Zealand,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,a818c1be,exact,auction_2027_pool_full.csv,False,True,False,9.15,26,tail,True,True,False,9.38,63,tail
+Tushar Deshpande,India,False,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,46a9bea1,initial+surname,auction_2027_pool_full.csv,True,True,False,10.1,10,tail,True,True,False,9.88,17,tail
+Allah Mohammad Ghazanfar,Afghanistan,True,Bowler,auction_pool,1.5,,auction_2027_pool_full.csv,9ca68676,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,11.0,1,,False,True,False,9.5,14,tail
+Arab Gul,Afghanistan,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,aed2b202,league exact (country not checked),auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.0,1,
+Maheesh Theekshana,Sri Lanka,True,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,f24c6701,initial+surname,auction_2027_pool_full.csv,False,True,False,9.67,6,tail,False,True,False,9.3,81,tail
+Mujeeb Ur Rahman,Afghanistan,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,7d92277a,exact,auction_2027_pool_full.csv,False,False,False,8.5,2,,False,True,False,9.61,56,tail
+Himmat Singh,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,ebcfef83,exact,auction_2027_pool_full.csv,False,False,False,7.0,5,lower,False,False,True,5.16,31,middle
+Mahipal Lomror,India,False,Batter,auction_pool,0.4,,auction_2027_pool_full.csv,da934ee8,initial+surname,auction_2027_pool_full.csv,False,False,True,5.38,32,middle,False,False,False,5.04,53,middle
+Nitish Rana,India,False,Batter,auction_pool,0.5,,auction_2027_pool_full.csv,fb2d1dda,exact,auction_2027_pool_full.csv,False,False,False,3.41,80,middle,False,False,False,3.44,106,middle
+Pukhraj Mann,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,4a9a8c3d,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.5,8,middle
+Sahil Parakh,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,926c7443,league initial+surname,auction_2027_pool_full.csv,False,False,False,2.5,4,,False,False,False,2.45,11,top
+Shahrukh Khan,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,7dcb9bc9,exact,auction_2027_pool_full.csv,False,False,True,6.09,54,middle,False,False,True,5.99,72,middle
+Uday Saharan,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,09919b95,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.4,10,top
+Yash Dhull,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,dd7e9b3b,league initial+surname,auction_2027_pool_full.csv,False,False,False,4.33,3,,False,False,False,2.74,23,top
+Khilan Patel,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,de85a35e,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.0,4,
+Krish Bhagat,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,e48a4814,exact,auction_2027_pool_full.csv,False,False,False,8.5,2,,False,False,False,7.5,4,
+M Hemanth Reddy,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,82eb91c3,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.82,11,opener
+Manvanth Kumar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,73aee6dd,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.67,6,middle
+Nehal Wadhera,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,d1a60072,initial+surname,auction_2027_pool_full.csv,False,False,False,5.14,37,middle,False,False,False,5.1,48,middle
+Prashant Veer,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,e148e6bd,league initial+surname,auction_2027_pool_full.csv,False,False,False,7.0,5,lower,False,False,False,6.92,13,lower
+Sukhdeep Singh Bajwa,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,889e817b,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,8.83,6,tail
+Vikalp Tiwari,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,16e94e65,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.67,6,top
+Abishek Porel,India,False,Wicketkeeper,auction_pool,0.4,,auction_2027_pool_full.csv,ad3b6e95,exact,auction_2027_pool_full.csv,False,False,False,3.52,33,opener,False,False,False,2.95,43,opener
+Bipin Saurabh,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,4cb5e3d1,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.15,13,opener
+Mohammed Azharuddeen,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,4ae89f36,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.7,20,opener
+Ravi Singh,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,548516a6,exact,auction_2027_pool_full.csv,False,False,False,6.0,1,,False,False,False,4.62,8,middle
+SDNV Prasad,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,5b7c8d40,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.45,11,middle
+Siddharth Joon,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Tejasvi Dahiya,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,f12fe2a1,initial+surname,auction_2027_pool_full.csv,False,False,False,7.0,2,,False,False,False,5.0,12,middle
+Yash Dalal,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Abhilash Shetty,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,6b3fb8f8,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.25,4,
+Mohammed Izhar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,6a0fd443,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.0,1,
+Money Grewal,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Naman Tiwari,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Onkar Tarmale,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Pratyush Kumar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,87657dc6,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,1,
+Raj Limbani,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,04d1cdd2,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.0,1,
+Satyanarayana Raju,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,c27b5a0e,league manual,auction_2027_pool_full.csv,False,False,False,11.0,1,,True,True,False,10.0,5,tail
+Badal Rawat,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,5b437ef5,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.2,5,tail
+Bailapudi Yeswanth,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,13343b2e,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.5,2,
+Gurdeep Singh Sodhi,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Kartik Chadha,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,a0b59259,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Kumar Kartikeya,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,f6d8a7ab,initial+surname,auction_2027_pool_full.csv,False,False,False,9.5,4,,False,False,False,9.78,9,tail
+Mayank Markande,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,a9fd84fb,exact,auction_2027_pool_full.csv,False,False,False,10.33,3,,False,False,False,9.5,6,tail
+Satvik Deswal,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Shivam Shukla,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,4de4c0e9,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.4,5,tail
+Dan Lawrence,England,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,4b685e2d,league exact (country not checked),auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.42,107,middle
+James Coles,England,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,9c643d7b,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.63,51,middle
+Keemo Paul,West Indies,True,All-Rounder,auction_pool,1.5,,auction_2027_pool_full.csv,75224f22,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,True,False,True,6.48,82,lower
+Michael Bracewell,New Zealand,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,e38bce7a,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,4.5,4,,False,False,False,5.05,65,middle
+Nikhil Chaudhary,Australia,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,1f84183a,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.85,46,middle
+Tom Curran,England,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,e86754b2,exact,auction_2027_pool_full.csv,False,False,False,7.17,6,lower,True,False,True,6.46,114,lower
+Wiaan Mulder,South Africa,True,All-Rounder,auction_pool,2.0,,auction_2027_pool_full.csv,c96f6ac5,exact,auction_2027_pool_full.csv,False,False,False,9.0,1,,False,True,False,5.02,86,middle
+Will Sutherland,Australia,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,bc2d4f2e,league exact (country not checked),auction_2027_pool_full.csv,False,False,False,,0,,False,False,True,6.75,72,lower
+Kuldeep Sen,India,False,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,2e78f685,exact,auction_2027_pool_full.csv,False,False,False,11.0,1,,True,True,False,9.75,4,
+Mahli Beardman,Australia,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,b5a12740,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,2,
+Riley Meredith,Australia,True,Bowler,auction_pool,1.5,,auction_2027_pool_full.csv,64775749,exact,auction_2027_pool_full.csv,True,False,False,10.67,3,,True,True,False,10.32,31,tail
+Shamar Joseph,West Indies,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,97290faf,initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,True,False,False,9.92,12,tail
+Shivam Mavi,India,False,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,c38d3503,exact,auction_2027_pool_full.csv,True,True,False,9.12,8,tail,True,True,False,8.71,14,tail
+Sonny Baker,England,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,78c12883,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,11.0,2,
+Spencer Johnson,Australia,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,83c3e8e3,t20i initial+surname,auction_2027_pool_full.csv,False,True,False,10.5,6,tail,False,True,False,9.96,23,tail
+Umran Malik,India,False,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,81c08fa3,exact,auction_2027_pool_full.csv,False,False,False,9.83,6,tail,False,False,False,10.0,7,tail
+Aaryavir Sehwag,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Abhinav Manohar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,0890552f,exact,auction_2027_pool_full.csv,False,False,False,5.9,20,middle,False,False,True,5.74,31,middle
+Ashwin Hebbar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,b11d8647,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.09,23,opener
+Atharva Taide,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,1ac746c8,exact,auction_2027_pool_full.csv,False,False,False,2.0,10,opener,False,False,False,1.5,34,opener
+Balasubramaniam Sachin,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,248dec76,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.43,7,opener
+Kodimela Himateja,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,7bdcc4d2,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.5,6,middle
+Shikhar Mohan,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,name only matches other country,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Vihaan Malhotra,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,ab302ce2,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.0,7,opener
+Emanjot Singh Chahal,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,1a4900b4,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.0,1,
+Karan Lal,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,72147266,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.15,13,opener
+Mangesh Yadav,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,721906a8,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,1,
+Md Kounain Quraishi,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,26d4bd85,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.0,5,middle
+Nachiket Bhute,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,5f06c5a8,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,7.12,8,middle
+Samant Jakhar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,ec181c76,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.33,6,middle
+Sanvir Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,b0f2baf4,exact,auction_2027_pool_full.csv,False,False,False,7.8,5,lower,False,False,True,6.38,21,middle
+Yudhvir Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,4885bbe6,exact,auction_2027_pool_full.csv,False,False,False,8.75,4,,False,True,False,8.14,14,lower
+Andries Gous,USA,True,Wicketkeeper,auction_pool,0.5,,auction_2027_pool_full.csv,d1305df0,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.69,94,opener
+Aryan Juyal,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,5f2732f7,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.45,11,middle
+Harvansh Pangalia,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,75a16532,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.0,7,top
+Harvik Desai,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,9c86350f,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.59,17,opener
+Kunal Chandela,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,d38c03d4,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.84,19,middle
+Kunal Singh Rathore,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,e3851766,league initial+surname,auction_2027_pool_full.csv,False,False,False,3.0,1,,False,False,False,4.15,13,top
+Robin Minz,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,bafd0398,initial+surname,auction_2027_pool_full.csv,False,False,False,6.25,4,,False,False,False,6.17,6,middle
+Ruchit Ahir,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,a24c3894,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.0,8,middle
+Chetan Sakariya,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,2cdce1be,exact,auction_2027_pool_full.csv,True,True,False,9.75,8,tail,True,True,False,9.6,10,tail
+Harsh Raj,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,18582dcd,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.0,3,
+Ishant Sharma,India,False,Bowler,auction_pool,0.5,,auction_2027_pool_full.csv,5bb1a1c4,exact,auction_2027_pool_full.csv,False,True,False,11.0,3,,False,True,False,11.0,5,tail
+M Nidheesh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,96513a65,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,8.0,3,
+Rishabh Rajput,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Safvan Patel,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,name only matches other country,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Simarjeet Singh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,30df8c66,exact,auction_2027_pool_full.csv,False,True,False,9.33,6,tail,False,True,False,9.14,7,tail
+Vivek Shelar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,386a79ff,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,1,
+Amit Kumar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,d0487eb9,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jhathavedh Subramanyan,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,eb19d010,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Karthik B Nair,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,3dc70ddd,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,4,
+Mohit Rathee,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,9a5f2863,exact,auction_2027_pool_full.csv,False,False,False,11.0,1,,False,False,False,11.0,1,
+Rahul Bhutra,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rohan Bhutra,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Vignesh Puthur,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,1e030637,initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Vishal Nishad,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Daniel Sams,Australia,True,All-Rounder,auction_pool,1.5,,auction_2027_pool_full.csv,caf69bf7,exact,auction_2027_pool_full.csv,False,True,False,6.54,13,lower,True,True,True,6.51,167,lower
+David Wiese,South Africa,True,All-Rounder,auction_pool,1.5,,auction_2027_pool_full.csv,aa8d28ae,exact,auction_2027_pool_full.csv,False,False,False,7.67,3,,True,False,True,6.39,133,lower
+Matthew Forde,West Indies,True,All-Rounder,auction_pool,1.25,,auction_2027_pool_full.csv,83d17bbc,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,7.62,42,lower
+Mohammad Nabi,Afghanistan,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,62af8546,exact,auction_2027_pool_full.csv,False,False,False,6.33,9,middle,False,False,True,5.8,128,middle
+Nqobani Mokoena,South Africa,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,201facae,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.5,4,
+Roston Chase,West Indies,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,3feda4fa,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.68,118,middle
+Adam Milne,New Zealand,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,350bb1b1,exact,auction_2027_pool_full.csv,False,False,False,8.5,4,,True,True,False,8.89,38,tail
+Blessing Muzarabani,Zimbabwe,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,449f4e3c,exact,auction_2027_pool_full.csv,False,False,False,,0,,True,True,False,10.25,24,tail
+Dilshan Madushanka,Sri Lanka,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,de7d833e,initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,10.23,13,tail
+Fazalhaq Farooqi,Afghanistan,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,e9c7f0d0,exact,auction_2027_pool_full.csv,False,True,False,11.0,3,,True,True,False,10.73,15,tail
+Gerald Coetzee,South Africa,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,3204c99f,exact,auction_2027_pool_full.csv,False,False,False,8.57,7,tail,True,True,False,8.31,39,lower
+Ottneil Baartman,South Africa,True,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,6b9eb501,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,True,False,False,10.62,16,tail
+Umesh Yadav,India,False,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,cc1e8c68,exact,auction_2027_pool_full.csv,False,True,False,9.2,15,tail,False,True,False,9.2,20,tail
+Will O'Rourke,New Zealand,True,Bowler,auction_pool,2.0,,auction_2027_pool_full.csv,cb9b8664,initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,10.6,5,tail
+Ajay Mandal,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,31ee319e,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.83,18,middle
+Aman Mokhade,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,e2f3201a,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.33,3,
+Ankit Kumar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,9765545f,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.6,10,opener
+Anmolpreet Singh,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,1399b39c,exact,auction_2027_pool_full.csv,False,False,False,2.0,9,opener,False,False,False,3.17,35,middle
+Jay Jain,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Manan Vohra,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,c03e2850,exact,auction_2027_pool_full.csv,False,False,False,2.0,6,opener,False,False,False,1.45,22,opener
+Paul Walter,England,True,Batter,auction_pool,0.5,,auction_2027_pool_full.csv,57590dbb,league manual,auction_2027_pool_full.csv,False,False,False,,0,,True,False,False,4.39,118,middle
+Rahul Kumar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,d53a4fee,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,1,
+Arjun Rajput,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,ba87f6ab,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,4.0,1,
+Ayush Vartak,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Deepesh Devendran,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Kartik Yadav,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,3f906330,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Mohit Ulva,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,f301c88c,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,2,
+RS Ambrish,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Tripuresh Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,3c29632a,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,7.4,5,lower
+Varun Bisht,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,c489ef5c,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.5,6,lower
+Abhishek Pathak,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Aditya Raval,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Ashish Siwach,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Athish SR,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Dinesh Bana,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,224fe44d,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.0,6,middle
+Hardik Tamore,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,3082eac3,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.67,9,opener
+Rituraj Sharma,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 4 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Tushar Raheja,India,False,Wicketkeeper,auction_pool,0.3,,auction_2027_pool_full.csv,cd649e47,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.17,6,opener
+Jakeem Pollard,West Indies,True,Bowler,auction_pool,0.4,,auction_2027_pool_full.csv,038b810c,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,1,
+KM Asif,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,798cc28e,exact,auction_2027_pool_full.csv,False,False,False,11.0,1,,True,True,False,11.0,2,
+Kuldip Yadav,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,030f3089,league manual,auction_2027_pool_full.csv,False,False,False,10.0,1,,False,False,False,7.8,5,tail
+Navpreet Singh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Pranav Ragavendra,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sahil Bhaskar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sayan Ghosh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,d4b8ea98,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,3,
+Tom Balkin,Australia,True,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Aniket Rahal,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jassinder Singh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 2 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jikku Bright,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jishan Adil,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Khairullah Nikmal,Afghanistan,True,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Mayur Patel,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 4 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Ramesh Kumar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 3 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Tejpreet Singh,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Chris Green,Australia,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,19b9f399,exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,7.49,144,lower
+Dunith Wellalage,Sri Lanka,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,736123bb,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,True,6.78,46,lower
+Eathan Bosch,South Africa,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,28d6c44d,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,8.13,31,lower
+Jason Smith,South Africa,True,All-Rounder,auction_pool,0.75,,auction_2027_pool_full.csv,91cd48e0,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.47,19,middle
+Zak Foulkes,New Zealand,True,All-Rounder,auction_pool,1.0,,auction_2027_pool_full.csv,30f92334,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,8.33,18,lower
+Billy Stanlake,Australia,True,Bowler,auction_pool,1.25,,auction_2027_pool_full.csv,6834d1f2,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,10.56,9,tail
+Dushmantha Chameera,Sri Lanka,True,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,327b58d3,exact,auction_2027_pool_full.csv,False,True,False,9.0,12,tail,True,True,False,9.25,53,tail
+Kwena Maphaka,South Africa,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,107c26fb,exact,auction_2027_pool_full.csv,False,False,False,9.0,1,,True,True,False,9.92,13,tail
+Lizaad Williams,South Africa,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,a1d95bd8,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,11.0,1,,True,True,False,9.53,19,tail
+Matthew Fisher,New Zealand,True,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,7068c81e,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Aarya Desai,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,8053c798,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.78,9,opener
+Adarsh Singh,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,fe04825d,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.0,4,
+Danish Malewar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,9e6032fa,league initial+surname,auction_2027_pool_full.csv,False,False,False,2.0,2,,False,False,False,2.5,10,opener
+Parth Choudhary,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rohan Kunnummal,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,a6004ded,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.47,15,opener
+Sachin Yadav,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 2 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Salman Nizar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,47ff3985,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.08,13,middle
+Yajas Sharma,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,"league unsure: role does not fit the balls (faced 8, bowled 0)",auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Aman Bhadoriya,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,1760e2c7,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Arjun Azad,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,05f904a0,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.0,7,opener
+Aryaman Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,29d8f4f5,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.0,3,
+Maxwell Swaminathan,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,1a310194,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.25,4,
+Pugazhendi Akash,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,37185bd8,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.0,7,top
+Ritik Tada,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,21b7d47e,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.5,2,
+Sunny Sandhu,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,59de09fb,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.5,4,
+Yash Kadam,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,9caa1cad,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.71,7,middle
+Anshuman Hooda,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Arbind Rai,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 2 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Atif Mushtaq,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Ishant Bhardwaj,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+JJ Basson,South Africa,True,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rakshan Readdi,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,adee5bbd,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,10.75,4,
+Vidwath Kaverappa,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,d4d929b0,initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,1,
+Vijay Kumar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Blair Tickner,New Zealand,True,Bowler,auction_pool,1.0,,auction_2027_pool_full.csv,48ad3373,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.0,3,
+Jayden Seales,West Indies,True,Bowler,auction_pool,1.5,,auction_2027_pool_full.csv,ded9ff1e,t20i exact,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,10.36,14,tail
+Matthew Potts,England,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,894b2d25,t20i initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,True,True,False,9.17,23,tail
+Reece Topley,England,True,Bowler,auction_pool,0.75,,auction_2027_pool_full.csv,8db7f47f,initial+surname,auction_2027_pool_full.csv,False,False,False,10.0,1,,True,True,False,10.62,32,tail
+Richard Gleeson,England,True,Bowler,auction_pool,1.5,,auction_2027_pool_full.csv,402f8494,exact,auction_2027_pool_full.csv,False,False,False,11.0,1,,True,True,False,10.68,25,tail
+Anirudh Singh,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,ambiguous,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Anmol Sharma,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 6 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Matthew de Villiers,South Africa,True,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Musaif Ajaz,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rahul Raj Namala,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,34aee48b,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.0,1,
+Atharva Ankolekar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,d6cd318e,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,7.82,11,lower
+Daksh Kamra,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Dev Lakra,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,e41832f1,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,1,
+Eden Apple Tom,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jordan Thompson,England,True,All-Rounder,auction_pool,0.5,,auction_2027_pool_full.csv,1d2f290a,league manual,auction_2027_pool_full.csv,False,False,False,,0,,True,False,True,6.77,79,lower
+Madhav Singh Pathania,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sairaj Patil,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,79b35258,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,7.29,7,lower
+Swapnil Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,983f2f61,exact,auction_2027_pool_full.csv,False,False,False,7.83,6,lower,False,False,False,6.71,14,lower
+Divansh Rawat,India,False,Bowler,auction_pool,0.5,,auction_2027_pool_full.csv,,league unsure: 2 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Ganesh Suthar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jitender Rana,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,773340d5,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,1,
+Lalit Yadav,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,ad427b5c,exact,auction_2027_pool_full.csv,False,False,False,5.95,21,middle,False,False,False,5.58,38,middle
+Manit Jasrotia,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Parush Mandal,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Dheeraj Kumar,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+S Sooraj Varma,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Shubham Khajuria,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,d8a90827,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,2.38,13,opener
+Sumeir Zaveri,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Yash Bhatia,India,False,Batter,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Aman Khan,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,378daa89,exact,auction_2027_pool_full.csv,False,False,False,7.4,10,lower,False,False,False,6.35,26,lower
+Atit Sheth,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,4312e8f9,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,True,False,6.94,18,lower
+Chiragvir Dhindsa,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,48b74711,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,7.5,6,lower
+Hrithik Shokeen,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,0c9652b0,league manual,auction_2027_pool_full.csv,False,False,False,7.83,6,tail,False,False,False,7.83,6,tail
+Mayank Rawat,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,2b801189,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.0,3,
+Praveen Dubey,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,ed5a5510,initial+surname,auction_2027_pool_full.csv,False,False,False,8.5,2,,False,False,False,6.9,10,lower
+Tanush Kotian,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,5724e517,exact,auction_2027_pool_full.csv,False,False,False,2.0,1,,False,False,False,7.8,5,tail
+Yuvraj Chaudhary,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,1730e08e,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.4,5,middle
+Ajay Yadav,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Gideon Peters,South Africa,True,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,360f4e4b,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,11.0,3,
+Harsh Tanna,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Irfan Umair,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sayed Irfan Aftab,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sunil Kumar,India,False,Bowler,auction_pool,0.3,,auction_2027_pool_full.csv,,name only matches other country,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Divyansh Joshi,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,989006c5,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,1.86,7,opener
+Kartik Siddhu,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+R Rajkumar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,bf944ed9,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,6.43,7,middle
+Rajandeep Singh,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,9813ef6c,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.6,5,middle
+Sammar Gajjar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,ba19f1be,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.5,8,middle
+Shubhang Hegde,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,4fc7fc34,league initial+surname,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,9.0,1,
+Vanshaj Sharma,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,c99b9c89,league manual,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,8.0,2,
+Yash Dabas,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Amshi de Silva,USA,True,All-Rounder,auction_pool,0.4,,auction_2027_pool_full.csv,dbe38f35,league exact (country not checked),auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,10.14,7,tail
+Aryan Pandey,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 3 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Ashwanth Valthapa,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,name only matches other country,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Harsh Tyagi,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,4a15018a,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,7.36,11,lower
+Luckyraj Vaghela,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Mopada Ravikiran,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rohit Kumar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 2 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Yash Rathod,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,5e941faa,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,3.5,2,
+Ankit Dabas,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Irfan ul-Haq,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,c9b0f3df,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jitender Pal,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Jonty Sidhu,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,b3309131,league exact,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,5.0,1,
+Pavan Shankar,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Rohan Rana,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Siddhant Bansal,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,no IPL or T20I data,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Sumit Sharma,India,False,All-Rounder,auction_pool,0.3,,auction_2027_pool_full.csv,,league unsure: 4 people with this name in the register,auction_2027_pool_full.csv,False,False,False,,0,,False,False,False,,0,
+Akeal Hosein,West Indies,True,Bowler,retained,2.0,Chennai Super Kings,retained_2027.pdf (official IPL),4d7f517e,exact,retained_2027.pdf (official IPL),False,False,False,8.25,4,,False,True,False,7.89,129,lower
+Anshul Kamboj,India,False,Bowler,retained,3.4,Chennai Super Kings,retained_2027.pdf (official IPL),fcc21ace,initial+surname,retained_2027.pdf (official IPL),True,True,False,9.4,10,tail,True,True,False,9.25,12,tail
+Ayush Mhatre,India,False,Batter,retained,0.3,Chennai Super Kings,retained_2027.pdf (official IPL),b2b4f545,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,False,2.23,13,top,False,False,False,2.23,13,top
+Dewald Brevis,South Africa,True,Batter,retained,2.2,Chennai Super Kings,retained_2027.pdf (official IPL); country: Wikipedia,844e79d1,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.33,24,middle,False,False,False,3.92,108,middle
+Gurjapneet Singh,India,False,Bowler,retained,2.2,Chennai Super Kings,retained_2027.pdf (official IPL),cc61ee8f,exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,9.2,5,tail
+Jack Edwards,Australia,True,All-Rounder,retained,3.0,Chennai Super Kings,retained_2027.pdf (official IPL),f787e0eb,t20i exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,True,False,4.53,57,middle
+Jamie Overton,England,True,All-Rounder,retained,1.5,Chennai Super Kings,retained_2027.pdf (official IPL),59559bc2,initial+surname,retained_2027.pdf (official IPL),False,False,False,7.62,8,lower,True,False,True,6.6,101,lower
+Kartik Sharma,India,False,Batter,retained,14.2,Chennai Super Kings,retained_2027.pdf (official IPL),7b679de5,exact,retained_2027.pdf (official IPL),False,False,False,4.91,11,middle,False,False,False,4.6,20,middle
+Liam Livingstone,England,True,Batter,retained,6.0,Chennai Super Kings,retained_2027.pdf (official IPL),50c6bc2b,exact,retained_2027.pdf (official IPL),False,False,False,4.42,45,middle,False,False,False,4.06,208,middle
+Mukesh Choudhary,India,False,Bowler,retained,0.3,Chennai Super Kings,retained_2027.pdf (official IPL),765a4731,exact,retained_2027.pdf (official IPL),False,True,False,10.67,3,,True,True,False,10.14,7,tail
+Noor Ahmad,Afghanistan,True,Bowler,retained,10.0,Chennai Super Kings,retained_2027.pdf (official IPL),efc04be7,exact,retained_2027.pdf (official IPL),False,False,False,9.76,17,tail,False,False,False,9.59,51,tail
+Rahul Chahar,India,False,Bowler,retained,5.2,Chennai Super Kings,retained_2027.pdf (official IPL),2ed569a0,initial+surname,retained_2027.pdf (official IPL),False,False,False,9.11,19,tail,False,False,False,9.0,25,tail
+Ramakrishna Ghosh,India,False,Batter,retained,0.3,Chennai Super Kings,retained_2027.pdf (official IPL),dee07622,manual,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,6.2,5,middle
+Ruturaj Gaikwad,India,False,Batter,retained,18.0,Chennai Super Kings,retained_2027.pdf (official IPL),45a43fe2,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,False,1.61,84,opener,False,False,False,1.64,109,opener
+Sanju Samson,India,False,Wicketkeeper,retained,18.0,Chennai Super Kings,retained_2027.pdf (official IPL),a4cc73aa,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,2.81,97,top,False,False,False,2.66,167,top
+Sarfaraz Khan,India,False,Batter,retained,0.75,Chennai Super Kings,retained_2027.pdf (official IPL),f088b960,manual,retained_2027.pdf (official IPL),False,False,False,4.52,21,middle,False,False,False,4.95,39,middle
+Shivam Dube,India,False,All-Rounder,retained,12.0,Chennai Super Kings,retained_2027.pdf (official IPL),a4e37e47,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.9,83,middle,False,False,False,5.16,146,middle
+Shreyas Gopal,India,False,All-Rounder,retained,0.3,Chennai Super Kings,retained_2027.pdf (official IPL),7a8bd078,exact,retained_2027.pdf (official IPL),False,False,False,8.5,8,tail,False,False,False,7.91,11,lower
+Urvil Patel,India,False,Wicketkeeper,retained,0.3,Chennai Super Kings,retained_2027.pdf (official IPL),cf59b3f0,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,3.1,10,top,False,False,False,2.34,32,opener
+Ashutosh Sharma,India,False,Batter,retained,3.8,Delhi Capitals,retained_2027.pdf (official IPL),84d9c311,exact,retained_2027.pdf (official IPL),False,False,False,7.12,26,lower,False,False,False,7.15,33,lower
+Auqib Dar,India,False,All-Rounder,retained,8.4,Delhi Capitals,retained_2027.pdf (official IPL),7c3c0337,manual,retained_2027.pdf (official IPL),False,False,False,8.5,2,,False,False,False,8.0,6,lower
+Axar Patel,India,False,All-Rounder,retained,16.5,Delhi Capitals,retained_2027.pdf (official IPL),2e171977,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,6.11,72,middle,False,False,True,6.29,127,lower
+David Miller,South Africa,True,Batter,retained,2.0,Delhi Capitals,retained_2027.pdf (official IPL),d67d5f00,exact,retained_2027.pdf (official IPL),False,False,True,5.13,68,middle,False,False,False,5.02,218,middle
+KL Rahul,India,False,Batter,retained,14.0,Delhi Capitals,retained_2027.pdf (official IPL),b17e2f24,exact,retained_2027.pdf (official IPL),False,False,False,1.74,92,opener,False,False,False,1.63,119,opener
+Kyle Jamieson,New Zealand,True,Bowler,retained,2.0,Delhi Capitals,retained_2027.pdf (official IPL),68c56d09,exact,retained_2027.pdf (official IPL),False,True,False,8.2,10,lower,False,True,False,8.45,29,tail
+Lungisani Ngidi,South Africa,True,Bowler,retained,2.0,Delhi Capitals,retained_2027.pdf (official IPL),f834dcfc,initial+surname,retained_2027.pdf (official IPL),True,False,False,10.25,4,,True,True,False,10.12,33,tail
+Madhav Tiwari,India,False,Batter,retained,0.4,Delhi Capitals,retained_2027.pdf (official IPL),fb5f69e4,initial+surname,retained_2027.pdf (official IPL),False,False,False,8.0,2,,False,False,False,8.0,2,
+Mukesh Kumar,India,False,Bowler,retained,8.0,Delhi Capitals,retained_2027.pdf (official IPL),2cffab74,exact,retained_2027.pdf (official IPL),True,True,False,10.6,5,tail,True,True,False,10.42,12,tail
+Prithvi Shaw,India,False,Batter,retained,0.75,Delhi Capitals,retained_2027.pdf (official IPL),8b3e9c7c,exact,retained_2027.pdf (official IPL),False,False,False,1.11,54,opener,False,False,False,1.08,74,opener
+Rishabh Pant,India,False,Wicketkeeper,retained,15.0,Delhi Capitals,retained_2027.pdf (official IPL),919a3be2,exact,retained_2027.pdf (official IPL),False,False,False,4.05,82,middle,False,False,False,3.98,114,middle
+Sameer Rizvi,India,False,Batter,retained,0.95,Delhi Capitals,retained_2027.pdf (official IPL),f89d3b11,exact,retained_2027.pdf (official IPL),False,False,False,4.78,18,middle,False,False,False,4.88,32,middle
+Tripurana Vijay,India,False,Bowler,retained,0.3,Delhi Capitals,retained_2027.pdf (official IPL),51ec3919,initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,8.5,2,
+Tristan Stubbs,South Africa,True,Wicketkeeper,retained,10.0,Delhi Capitals,retained_2027.pdf (official IPL); country: Wikipedia,85b3fab2,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,5.65,43,middle,False,False,True,5.28,130,middle
+Vipraj Nigam,India,False,Bowler,retained,0.5,Delhi Capitals,retained_2027.pdf (official IPL),5ffc0565,initial+surname,retained_2027.pdf (official IPL),False,False,False,7.4,10,lower,False,False,False,7.36,11,lower
+Zeeshan Ansari,India,False,Bowler,retained,0.4,Delhi Capitals,retained_2027.pdf (official IPL),36619795,exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,9.0,2,
+Anuj Rawat,India,False,Wicketkeeper,retained,0.3,Gujarat Titans,retained_2027.pdf (official IPL),c8f5f961,exact,retained_2027.pdf (official IPL),False,False,False,4.48,21,opener,False,False,False,3.82,40,opener
+Ashok Sharma,India,False,Bowler,retained,0.9,Gujarat Titans,retained_2027.pdf (official IPL),50c09020,exact,retained_2027.pdf (official IPL),False,False,False,10.0,2,,False,False,False,10.0,2,
+Glenn Phillips,New Zealand,True,Batter,retained,2.0,Gujarat Titans,retained_2027.pdf (official IPL),9a46c4e5,exact,retained_2027.pdf (official IPL),False,False,False,5.15,13,middle,False,False,False,3.93,149,middle
+Gurnoor Singh Brar,India,False,Bowler,retained,1.3,Gujarat Titans,retained_2027.pdf (official IPL),99258814,manual,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,,0,
+Harshal Patel,India,False,Bowler,retained,4.0,Gujarat Titans,retained_2027.pdf (official IPL),f986ca1a,initial+surname,retained_2027.pdf (official IPL),True,False,False,8.48,31,tail,True,False,False,7.14,51,tail
+Jason Holder,West Indies,True,All-Rounder,retained,7.0,Gujarat Titans,retained_2027.pdf (official IPL),0f721006,exact,retained_2027.pdf (official IPL),True,False,True,6.72,29,lower,True,True,True,6.49,201,lower
+Jayant Yadav,India,False,All-Rounder,retained,0.75,Gujarat Titans,retained_2027.pdf (official IPL),81049310,exact,retained_2027.pdf (official IPL),False,False,False,8.33,3,,False,False,False,8.7,10,tail
+Jos Buttler,England,True,Wicketkeeper,retained,15.75,Gujarat Titans,retained_2027.pdf (official IPL),99b75528,exact,retained_2027.pdf (official IPL),False,False,False,2.33,91,opener,False,False,False,2.32,216,opener
+Kagiso Rabada,South Africa,True,Bowler,retained,10.75,Gujarat Titans,retained_2027.pdf (official IPL),e62dd25d,exact,retained_2027.pdf (official IPL),True,True,False,9.1,30,tail,True,True,False,9.06,67,tail
+Kumar Kushagra,India,False,Wicketkeeper,retained,0.65,Gujarat Titans,retained_2027.pdf (official IPL),57ca01b3,exact,retained_2027.pdf (official IPL),False,False,False,5.75,4,,False,False,False,5.0,5,lower
+Manav Suthar,India,False,Bowler,retained,0.3,Gujarat Titans,retained_2027.pdf (official IPL),025c4400,manual,retained_2027.pdf (official IPL),False,False,False,9.0,1,,False,False,False,7.29,7,tail
+Mohammad Siraj,India,False,Bowler,retained,12.25,Gujarat Titans,retained_2027.pdf (official IPL),2f49c897,initial+surname,retained_2027.pdf (official IPL),False,True,False,10.2,20,tail,True,True,False,10.22,23,tail
+Mohd. Arshad Khan,India,False,All-Rounder,retained,1.3,Gujarat Titans,retained_2027.pdf (official IPL),12314277,manual,retained_2027.pdf (official IPL),False,True,False,7.71,14,lower,False,True,False,7.81,16,lower
+Nishant Sindhu,India,False,Batter,retained,0.3,Gujarat Titans,retained_2027.pdf (official IPL),3cea23da,initial+surname,retained_2027.pdf (official IPL),False,False,False,3.6,5,middle,False,False,False,3.73,15,middle
+Prasidh Krishna,India,False,Bowler,retained,9.5,Gujarat Titans,retained_2027.pdf (official IPL),85e0cf10,initial+surname,retained_2027.pdf (official IPL),True,False,False,10.25,8,tail,True,True,False,10.3,10,tail
+R. Sai Kishore,India,False,Bowler,retained,2.0,Gujarat Titans,retained_2027.pdf (official IPL),c7a995d3,exact,retained_2027.pdf (official IPL),False,False,False,9.4,5,tail,False,False,False,7.94,16,lower
+Rahul Tewatia,India,False,All-Rounder,retained,4.0,Gujarat Titans,retained_2027.pdf (official IPL),39a2dfa8,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,True,6.2,80,middle,False,False,True,6.24,96,middle
+Rashid Khan,Afghanistan,True,All-Rounder,retained,18.0,Gujarat Titans,retained_2027.pdf (official IPL); country: Wikipedia,5f547c8b,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,7.59,56,lower,False,False,False,7.47,158,lower
+Sai Sudharsan,India,False,Batter,retained,8.5,Gujarat Titans,retained_2027.pdf (official IPL),d5130a30,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,1.81,57,opener,False,False,False,2.02,66,opener
+Shubman Gill,India,False,Batter,retained,16.5,Gujarat Titans,retained_2027.pdf (official IPL),b4b99816,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,1.8,107,opener,False,False,False,1.78,137,opener
+Tom Banton,England,True,Batter,retained,2.0,Gujarat Titans,retained_2027.pdf (official IPL),25f7b7d6,exact,retained_2027.pdf (official IPL),False,False,False,2.5,2,,False,False,False,2.09,169,opener
+Washington Sundar,India,False,All-Rounder,retained,3.2,Gujarat Titans,retained_2027.pdf (official IPL),f19ccfad,exact,retained_2027.pdf (official IPL),False,False,True,5.44,48,middle,False,False,True,5.74,66,middle
+Angkrish Raghuvanshi,India,False,Batter,retained,3.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),d7017798,initial+surname,retained_2027.pdf (official IPL),False,False,False,3.73,30,top,False,False,False,3.07,42,top
+Anukul Roy,India,False,All-Rounder,retained,0.4,Kolkata Knight Riders,retained_2027.pdf (official IPL),e4cdf230,exact,retained_2027.pdf (official IPL),False,False,False,7.64,14,lower,False,False,False,6.81,26,middle
+Cameron Green,Australia,True,Batter,retained,25.2,Kolkata Knight Riders,retained_2027.pdf (official IPL),eaa76d3c,exact,retained_2027.pdf (official IPL),False,False,False,4.17,42,middle,False,False,False,4.1,67,middle
+Finn Allen,New Zealand,True,Batter,retained,2.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),bf74b130,manual,retained_2027.pdf (official IPL),False,False,False,1.91,11,opener,False,False,False,1.63,158,opener
+Harshit Rana,India,False,Bowler,retained,4.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),77b1aa15,exact,ESPNcricinfo IPL 2027 squad page,False,True,False,9.8,10,tail,True,True,False,8.71,17,tail
+Kartik Tyagi,India,False,Bowler,retained,0.3,Kolkata Knight Riders,retained_2027.pdf (official IPL),5d2eea49,exact,retained_2027.pdf (official IPL),True,False,False,9.6,10,tail,True,False,False,9.6,10,tail
+Manish Pandey,India,False,Batter,retained,0.75,Kolkata Knight Riders,retained_2027.pdf (official IPL),93b4fc78,exact,retained_2027.pdf (official IPL),False,False,False,3.73,44,top,False,False,False,3.77,66,top
+Prashant Solanki,India,False,Bowler,retained,0.3,Kolkata Knight Riders,retained_2027.pdf (official IPL),c695b423,manual,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,10.0,2,
+Ramandeep Singh,India,False,Batter,retained,4.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),be24ead0,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,7.23,26,lower,False,False,True,6.51,51,lower
+Rinku Singh,India,False,Batter,retained,13.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),0a509d6b,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,5.73,55,middle,False,False,True,5.64,86,middle
+Rovman Powell,West Indies,True,Batter,retained,1.5,Kolkata Knight Riders,retained_2027.pdf (official IPL),650d5e49,initial+surname,retained_2027.pdf (official IPL),False,False,True,6.0,30,middle,False,False,False,5.15,271,middle
+Sarthak Ranjan,India,False,Batter,retained,0.3,Kolkata Knight Riders,retained_2027.pdf (official IPL),d7cdefa9,league exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,2.0,3,
+Saurabh Dubey,India,False,Bowler,retained,0.3,Kolkata Knight Riders,retained_2027.pdf (official IPL),,no IPL or T20I data,ESPNcricinfo IPL 2027 squad page,False,False,False,,0,,False,False,False,,0,
+Sunil Narine,West Indies,True,All-Rounder,retained,12.0,Kolkata Knight Riders,retained_2027.pdf (official IPL); country: Wikipedia,9d430b40,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.28,69,opener,False,False,False,4.94,208,opener
+Tim Seifert,New Zealand,True,Wicketkeeper,retained,1.5,Kolkata Knight Riders,retained_2027.pdf (official IPL),4663bd23,initial+surname,retained_2027.pdf (official IPL),False,False,False,2.5,6,opener,False,False,False,2.6,210,opener
+Vaibhav Arora,India,False,Bowler,retained,1.8,Kolkata Knight Riders,retained_2027.pdf (official IPL),7c3b3b78,manual,retained_2027.pdf (official IPL),True,True,False,10.33,12,tail,False,True,False,10.44,16,tail
+Varun Chakaravarthy,India,False,Bowler,retained,12.0,Kolkata Knight Riders,retained_2027.pdf (official IPL),5b7ab5a9,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,10.6,15,tail,False,False,False,10.33,24,tail
+Abdul Samad,India,False,Batter,retained,4.2,Lucknow Super Giants,retained_2027.pdf (official IPL),8e514b4c,exact,retained_2027.pdf (official IPL),False,False,True,6.27,60,lower,False,False,True,5.99,74,middle
+Aiden Markram,South Africa,True,Batter,retained,2.0,Lucknow Super Giants,retained_2027.pdf (official IPL),6a26221c,exact,retained_2027.pdf (official IPL),False,False,False,3.33,66,middle,False,False,False,3.36,159,middle
+Akash Singh,India,False,Bowler,retained,0.3,Lucknow Super Giants,retained_2027.pdf (official IPL),b483905d,exact,retained_2027.pdf (official IPL),False,True,False,,0,,False,True,False,7.0,4,
+Akshat Raghuwanshi,India,False,Batter,retained,2.2,Lucknow Super Giants,retained_2027.pdf (official IPL),d8d67045,exact,retained_2027.pdf (official IPL),False,False,False,6.0,2,,False,False,False,3.7,10,middle
+Arjun Tendulkar,India,False,Bowler,retained,0.3,Lucknow Super Giants,retained_2027.pdf (official IPL),44aac2f0,exact,retained_2027.pdf (official IPL),False,False,False,8.5,2,,False,True,False,7.71,7,tail
+Arshin Kulkarni,India,False,Batter,retained,0.3,Lucknow Super Giants,retained_2027.pdf (official IPL),2d140b79,manual,retained_2027.pdf (official IPL),False,False,False,2.0,4,,False,False,False,3.09,11,opener
+Ayush Badoni,India,False,All-Rounder,retained,4.0,Lucknow Super Giants,retained_2027.pdf (official IPL),872b03f7,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,5.27,56,middle,False,False,True,4.99,70,middle
+Digvesh Rathi,India,False,Bowler,retained,0.3,Lucknow Super Giants,retained_2027.pdf (official IPL),13fc5c6d,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,10.5,4,,False,False,False,9.12,8,tail
+Josh Inglis,Australia,True,Wicketkeeper,retained,8.6,Lucknow Super Giants,retained_2027.pdf (official IPL),989889ff,exact,retained_2027.pdf (official IPL),False,False,False,3.12,16,top,False,False,False,3.1,139,middle
+Kuldeep Yadav,India,False,Bowler,retained,13.25,Lucknow Super Giants,retained_2027.pdf (official IPL),8d2c70ad,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,9.45,33,tail,False,False,False,9.38,40,tail
+Mayank Yadav,India,False,Bowler,retained,11.0,Lucknow Super Giants,retained_2027.pdf (official IPL),b1ad996b,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,9.0,1,,False,True,False,10.33,6,tail
+Mitchell Marsh,Australia,True,All-Rounder,retained,3.4,Lucknow Super Giants,retained_2027.pdf (official IPL); country: Wikipedia,3d8feaf8,exact,retained_2027.pdf (official IPL),False,False,False,2.27,48,opener,False,False,False,2.69,159,opener
+Mohsin Khan,India,False,Bowler,retained,4.0,Lucknow Super Giants,retained_2027.pdf (official IPL),c33d8116,exact,ESPNcricinfo IPL 2027 squad page,True,True,False,9.86,7,tail,False,True,False,9.8,10,tail
+Mukul Choudhary,India,False,Batter,retained,2.6,Lucknow Super Giants,retained_2027.pdf (official IPL),1c84109e,league manual,retained_2027.pdf (official IPL),False,False,False,6.6,10,lower,False,False,False,6.5,16,lower
+Nicholas Pooran,West Indies,True,Wicketkeeper,retained,21.0,Lucknow Super Giants,retained_2027.pdf (official IPL); country: Wikipedia,3241e3fd,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.4,95,middle,False,False,False,3.96,344,middle
+Prince Yadav,India,False,Bowler,retained,0.3,Lucknow Super Giants,retained_2027.pdf (official IPL),80b2fb19,exact,retained_2027.pdf (official IPL),True,False,False,9.67,3,,True,False,False,9.3,10,tail
+Sam Curran,England,True,All-Rounder,retained,2.4,Lucknow Super Giants,retained_2027.pdf (official IPL),e94915e6,exact,retained_2027.pdf (official IPL),True,True,False,5.07,45,middle,True,True,False,4.86,187,middle
+Shahbaz Ahmed,India,False,All-Rounder,retained,2.4,Lucknow Super Giants,retained_2027.pdf (official IPL),f9e6e7ef,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,6.2,40,middle,False,False,True,6.1,50,middle
+Arshdeep Singh,India,False,Bowler,retained,18.0,Mumbai Indians,retained_2027.pdf (official IPL),244048f6,exact,retained_2027.pdf (official IPL),True,True,False,10.8,15,tail,True,True,False,9.73,45,tail
+Ashwani Kumar,India,False,Bowler,retained,0.3,Mumbai Indians,retained_2027.pdf (official IPL),d45c29b1,exact,retained_2027.pdf (official IPL),False,False,False,10.0,1,,False,False,False,10.0,1,
+Corbin Bosch,South Africa,True,All-Rounder,retained,0.75,Mumbai Indians,retained_2027.pdf (official IPL); country: Wikipedia,172dff15,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,8.0,6,lower,True,False,True,6.7,54,lower
+Jasprit Bumrah,India,False,Bowler,retained,18.0,Mumbai Indians,retained_2027.pdf (official IPL),462411b3,exact,ESPNcricinfo IPL 2027 squad page,True,True,False,10.19,21,tail,True,True,False,10.26,27,tail
+Mitchell Santner,New Zealand,True,All-Rounder,retained,2.0,Mumbai Indians,retained_2027.pdf (official IPL); country: Wikipedia,e4a0deae,exact,retained_2027.pdf (official IPL),False,False,False,7.26,19,lower,False,False,True,6.5,102,lower
+Naman Dhir,India,False,Batter,retained,5.25,Mumbai Indians,retained_2027.pdf (official IPL),fffa744b,exact,retained_2027.pdf (official IPL),False,False,True,5.03,33,top,False,False,False,5.02,52,top
+Quinton de Kock,South Africa,True,Wicketkeeper,retained,1.0,Mumbai Indians,retained_2027.pdf (official IPL),372455c4,exact,retained_2027.pdf (official IPL),False,False,False,1.44,68,opener,False,False,False,1.72,240,opener
+Raghu Sharma,India,False,Bowler,retained,0.3,Mumbai Indians,retained_2027.pdf (official IPL),5b615e7c,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,,0,,False,False,False,10.5,2,
+Raj Angad Bawa,India,False,All-Rounder,retained,0.3,Mumbai Indians,retained_2027.pdf (official IPL),ba6b2f91,manual,retained_2027.pdf (official IPL),False,False,False,6.0,4,,False,False,False,5.8,5,middle
+Rohit Sharma,India,False,Batter,retained,16.3,Mumbai Indians,retained_2027.pdf (official IPL),740742ef,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,1.48,93,opener,False,False,False,1.49,132,opener
+Ryan Rickelton,South Africa,True,Wicketkeeper,retained,1.0,Mumbai Indians,retained_2027.pdf (official IPL),e66732f8,exact,retained_2027.pdf (official IPL),False,False,False,1.38,26,opener,False,False,False,1.74,92,opener
+Shardul Thakur,India,False,All-Rounder,retained,2.0,Mumbai Indians,retained_2027.pdf (official IPL),1abb78f8,exact,ESPNcricinfo IPL 2027 squad page,True,False,False,7.7,37,lower,True,False,False,7.89,46,lower
+Sherfane Rutherford,West Indies,True,Batter,retained,2.6,Mumbai Indians,retained_2027.pdf (official IPL),d014d5ac,exact,retained_2027.pdf (official IPL),False,False,True,5.1,20,middle,False,False,True,5.25,224,middle
+Suryakumar Yadav,India,False,Batter,retained,16.35,Mumbai Indians,retained_2027.pdf (official IPL),271f83cd,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,False,3.49,93,top,False,False,False,3.62,190,middle
+Tilak Varma,India,False,All-Rounder,retained,8.0,Mumbai Indians,retained_2027.pdf (official IPL),b0482a1d,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.52,65,middle,False,False,False,4.33,131,middle
+Will Jacks,England,True,Batter,retained,5.25,Mumbai Indians,retained_2027.pdf (official IPL),9caf69a1,exact,retained_2027.pdf (official IPL),False,False,False,3.62,26,top,False,True,False,2.28,183,opener
+Azmatullah Omarzai,Afghanistan,True,All-Rounder,retained,2.4,Punjab Kings,retained_2027.pdf (official IPL),8f6dd463,exact,retained_2027.pdf (official IPL),False,True,False,6.36,11,middle,True,True,True,6.06,63,middle
+Ben Dwarshuis,Australia,True,Bowler,retained,4.4,Punjab Kings,retained_2027.pdf (official IPL),e1b9f3a9,exact,retained_2027.pdf (official IPL),False,False,False,,0,,True,True,False,7.8,95,lower
+Cooper Connolly,Australia,True,Batter,retained,3.0,Punjab Kings,retained_2027.pdf (official IPL),fe366f34,initial+surname,retained_2027.pdf (official IPL),False,False,False,3.08,13,top,False,False,False,3.98,60,top
+Hardik Pandya,India,False,All-Rounder,retained,18.0,Punjab Kings,retained_2027.pdf (official IPL),dbe50b21,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,4.85,89,middle,False,False,True,5.13,157,middle
+Harnoor Pannu,India,False,Batter,retained,0.3,Punjab Kings,retained_2027.pdf (official IPL),,no IPL or T20I data,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,,0,
+Harpreet Brar,India,False,Bowler,retained,1.5,Punjab Kings,retained_2027.pdf (official IPL),c05edf8e,exact,retained_2027.pdf (official IPL),False,False,False,8.19,26,lower,False,False,False,8.0,40,lower
+Marco Jansen,South Africa,True,All-Rounder,retained,7.0,Punjab Kings,retained_2027.pdf (official IPL),81c36ee9,exact,retained_2027.pdf (official IPL),False,True,False,7.88,26,lower,False,True,False,7.18,85,lower
+Marcus Stoinis,Australia,True,Batter,retained,11.0,Punjab Kings,retained_2027.pdf (official IPL),d9273ee7,exact,retained_2027.pdf (official IPL),False,False,False,4.98,83,middle,False,False,False,4.34,238,middle
+Musheer Khan,India,False,Batter,retained,0.3,Punjab Kings,retained_2027.pdf (official IPL),d621b427,exact,retained_2027.pdf (official IPL),False,False,False,8.0,1,,False,False,False,3.2,10,top
+Prabhsimran Singh,India,False,Wicketkeeper,retained,4.0,Punjab Kings,retained_2027.pdf (official IPL),9418198b,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,1.86,64,opener,False,False,False,1.84,91,opener
+Priyansh Arya,India,False,Batter,retained,3.8,Punjab Kings,retained_2027.pdf (official IPL),b5797845,exact,retained_2027.pdf (official IPL),False,False,False,1.03,31,opener,False,False,False,1.04,49,opener
+Shashank Singh,India,False,All-Rounder,retained,5.5,Punjab Kings,retained_2027.pdf (official IPL),26989d80,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,6.02,42,middle,False,False,True,5.71,62,middle
+Shreyas Iyer,India,False,Batter,retained,26.75,Punjab Kings,retained_2027.pdf (official IPL),85ec8e33,exact,retained_2027.pdf (official IPL),False,False,False,3.7,83,middle,False,False,False,3.78,137,middle
+Suryansh Shedge,India,False,Batter,retained,0.3,Punjab Kings,retained_2027.pdf (official IPL),970ddd24,exact,retained_2027.pdf (official IPL),False,False,False,6.2,10,middle,False,False,False,6.47,17,lower
+Vishnu Vinod,India,False,Batter,retained,0.95,Punjab Kings,retained_2027.pdf (official IPL),0494fa6e,exact,retained_2027.pdf (official IPL),False,False,False,6.5,4,,False,False,False,4.96,23,middle
+Vyshak Vijaykumar,India,False,Bowler,retained,1.8,Punjab Kings,retained_2027.pdf (official IPL),54e52590,manual,retained_2027.pdf (official IPL),False,False,False,9.5,6,tail,True,False,False,9.07,14,tail
+Xavier Bartlett,Australia,True,Bowler,retained,0.8,Punjab Kings,retained_2027.pdf (official IPL),3b53243a,exact,retained_2027.pdf (official IPL),False,True,False,9.5,4,,True,True,False,8.28,65,lower
+Yash Thakur,India,False,Bowler,retained,1.6,Punjab Kings,retained_2027.pdf (official IPL),4b31f3a3,exact,retained_2027.pdf (official IPL),True,False,False,,0,,True,True,False,9.5,4,
+Yuzvendra Chahal,India,False,Bowler,retained,18.0,Punjab Kings,retained_2027.pdf (official IPL),57ee1fde,exact,retained_2027.pdf (official IPL),False,False,False,10.5,6,tail,False,False,False,10.17,12,tail
+Aman Rao Perala,India,False,Batter,retained,0.3,Rajasthan Royals,retained_2027.pdf (official IPL),,no IPL or T20I data,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,,0,
+Brijesh Sharma,India,False,Bowler,retained,0.3,Rajasthan Royals,retained_2027.pdf (official IPL),133bbd61,exact,retained_2027.pdf (official IPL),False,False,False,10.5,2,,True,False,False,9.8,5,tail
+Dasun Shanaka,Sri Lanka,True,All-Rounder,retained,2.0,Rajasthan Royals,retained_2027.pdf (official IPL); country: Wikipedia,3ff033bb,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,6.0,8,middle,False,False,True,5.88,186,middle
+Dhruv Jurel,India,False,Wicketkeeper,retained,14.0,Rajasthan Royals,retained_2027.pdf (official IPL),bcf325d2,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,4.88,51,middle,False,False,True,4.97,58,middle
+Donovan Ferreira,South Africa,True,Batter,retained,1.0,Rajasthan Royals,retained_2027.pdf (official IPL),f0af99a7,exact,retained_2027.pdf (official IPL),False,False,False,6.25,16,middle,False,False,True,5.84,92,middle
+Jofra Archer,England,True,Bowler,retained,12.5,Rajasthan Royals,retained_2027.pdf (official IPL),5574750c,exact,retained_2027.pdf (official IPL),True,True,False,8.1,29,lower,True,True,False,8.49,49,lower
+Lhuan-dre Pretorius,South Africa,True,Wicketkeeper,retained,0.3,Rajasthan Royals,retained_2027.pdf (official IPL); country: Wikipedia,60aa2db3,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.0,2,,False,False,False,1.47,51,opener
+Manimaran Siddharth,India,False,Bowler,retained,0.75,Rajasthan Royals,retained_2027.pdf (official IPL),cf0ccafa,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,False,,0,,False,False,False,9.75,4,
+Mohammed Shami,India,False,Bowler,retained,8.0,Rajasthan Royals,retained_2027.pdf (official IPL),8cf9814c,exact,ESPNcricinfo IPL 2027 squad page,False,True,False,9.5,20,tail,False,True,False,9.4,30,tail
+Nandre Burger,South Africa,True,Bowler,retained,3.5,Rajasthan Royals,retained_2027.pdf (official IPL); country: Wikipedia,465aa633,initial+surname,ESPNcricinfo IPL 2027 squad page,False,True,False,10.0,3,,False,True,False,9.95,20,tail
+Ravi Bishnoi,India,False,Bowler,retained,7.2,Rajasthan Royals,retained_2027.pdf (official IPL),df064e1a,exact,retained_2027.pdf (official IPL),False,False,False,9.05,20,tail,False,False,False,9.07,41,tail
+Ravindra Jadeja,India,False,All-Rounder,retained,14.0,Rajasthan Royals,retained_2027.pdf (official IPL),fe93fd9d,exact,ESPNcricinfo IPL 2027 squad page,False,False,True,5.95,81,middle,False,False,True,6.05,96,middle
+Riyan Parag,India,False,Batter,retained,14.0,Rajasthan Royals,retained_2027.pdf (official IPL),04a418e8,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.9,81,middle,False,False,False,4.77,99,middle
+Sandeep Sharma,India,False,Bowler,retained,4.0,Rajasthan Royals,retained_2027.pdf (official IPL),ce820073,exact,ESPNcricinfo IPL 2027 squad page,True,True,False,9.8,10,tail,True,True,False,9.8,15,tail
+Shubham Dubey,India,False,Batter,retained,0.8,Rajasthan Royals,retained_2027.pdf (official IPL),6b2ff18f,exact,retained_2027.pdf (official IPL),False,False,False,6.88,17,lower,False,False,True,6.16,31,lower
+Sushant Mishra,India,False,Bowler,retained,0.9,Rajasthan Royals,retained_2027.pdf (official IPL),,no IPL or T20I data,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,,0,
+Vaibhav Sooryavanshi,India,False,Batter,retained,1.1,Rajasthan Royals,retained_2027.pdf (official IPL),470f446b,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,2.0,23,opener,False,False,False,1.93,30,opener
+Yash Raj Punja,India,False,Bowler,retained,0.3,Rajasthan Royals,retained_2027.pdf (official IPL),02dfebbe,exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,11.0,1,
+Yashasvi Jaiswal,India,False,Batter,retained,18.0,Rajasthan Royals,retained_2027.pdf (official IPL),6c19c6e5,initial+surname,ESPNcricinfo IPL 2027 squad page,False,False,False,1.15,82,opener,False,False,False,1.28,109,opener
+Abhinandan Singh,India,False,Bowler,retained,0.3,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),82c10dac,exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,,0,
+Bhuvneshwar Kumar,India,False,Bowler,retained,10.75,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),2e81a32d,exact,retained_2027.pdf (official IPL),True,True,False,9.29,35,tail,True,True,False,9.0,51,tail
+Devdutt Padikkal,India,False,Batter,retained,2.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),2c25d4f5,exact,retained_2027.pdf (official IPL),False,False,False,2.7,89,opener,False,False,False,2.53,102,opener
+Jacob Duffy,New Zealand,True,Bowler,retained,2.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),dadbdb68,initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,True,True,False,10.71,14,tail
+Jitesh Sharma,India,False,Wicketkeeper,retained,11.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),800d2d97,manual,retained_2027.pdf (official IPL),False,False,True,5.54,59,middle,False,False,True,5.36,94,middle
+Jordan Cox,England,True,Batter,retained,0.75,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),ff154ecd,t20i initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,4.07,136,middle
+Josh Hazlewood,Australia,True,Bowler,retained,12.5,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),03806cf8,exact,retained_2027.pdf (official IPL),True,True,False,10.75,8,tail,False,True,False,10.84,19,tail
+Kanishk Chouhan,India,False,Bowler,retained,0.3,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),4014f320,league initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,8.0,3,
+Krunal Pandya,India,False,All-Rounder,retained,5.75,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),5b8c830e,initial+surname,retained_2027.pdf (official IPL),False,False,False,5.97,79,lower,False,False,False,5.61,101,middle
+Nuwan Thushara,Sri Lanka,True,Bowler,retained,1.6,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),ee1b6c27,initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,True,True,False,10.93,28,tail
+Phil Salt,England,True,Batter,retained,11.5,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),3d284ca3,initial+surname,retained_2027.pdf (official IPL),False,False,False,1.32,40,opener,False,False,False,1.39,237,opener
+Rajat Patidar,India,False,Batter,retained,11.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),c740ea83,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,3.75,52,middle,False,False,False,3.77,78,middle
+Rasikh Dar,India,False,Bowler,retained,6.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),b8527c3d,manual,retained_2027.pdf (official IPL),True,False,False,9.0,7,tail,True,True,False,7.5,14,tail
+Romario Shepherd,West Indies,True,All-Rounder,retained,1.5,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),c5aef772,initial+surname,retained_2027.pdf (official IPL),False,False,False,7.16,19,lower,True,False,False,7.04,179,lower
+Suyash Sharma,India,False,Bowler,retained,2.6,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),9440ef41,exact,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,10.0,2,
+Tim David,Australia,True,Batter,retained,3.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),f1f99156,exact,retained_2027.pdf (official IPL),False,False,True,6.1,59,middle,False,False,True,5.53,273,middle
+Venkatesh Iyer,India,False,Batter,retained,7.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),a24be938,exact,retained_2027.pdf (official IPL),False,False,False,3.32,62,opener,False,False,False,3.31,84,opener
+Vicky Ostwal,India,False,Bowler,retained,0.3,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),996e8568,league initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,7.5,4,
+Virat Kohli,India,False,Batter,retained,21.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),ba607b88,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,1.75,106,opener,False,False,False,2.04,140,opener
+Yash Dayal,India,False,Bowler,retained,5.0,Royal Challengers Bengaluru,retained_2027.pdf (official IPL),7210d461,exact,ESPNcricinfo IPL 2027 squad page,True,True,False,10.0,4,,True,True,False,10.33,6,tail
+Abhishek Sharma,India,False,All-Rounder,retained,14.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL),f29185a1,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,2.22,83,opener,False,True,False,1.96,161,opener
+Aniket Verma,India,False,Batter,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),a3b0600d,exact,retained_2027.pdf (official IPL),False,False,False,5.85,20,middle,False,False,False,5.85,26,middle
+Brydon Carse,England,True,All-Rounder,retained,1.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL),cad40f5e,t20i initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,True,True,6.78,49,lower
+Eshan Malinga,Sri Lanka,True,Bowler,retained,1.2,Sunrisers Hyderabad,retained_2027.pdf (official IPL),5750bcb4,initial+surname,retained_2027.pdf (official IPL),True,False,False,10.67,3,,True,False,False,10.38,13,tail
+Harsh Dubey,India,False,All-Rounder,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),25228673,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,8.0,5,lower,False,False,False,7.89,9,lower
+Heinrich Klaasen,South Africa,True,Wicketkeeper,retained,23.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL); country: Wikipedia,235c2bb6,exact,ESPNcricinfo IPL 2027 squad page,False,False,False,4.72,54,middle,False,False,False,4.75,163,middle
+Ishan Kishan,India,False,Wicketkeeper,retained,11.25,Sunrisers Hyderabad,retained_2027.pdf (official IPL),752f7486,exact,retained_2027.pdf (official IPL),False,False,False,2.44,94,opener,False,False,False,2.4,145,opener
+Khaleel Ahmed,India,False,Bowler,retained,4.8,Sunrisers Hyderabad,retained_2027.pdf (official IPL),a2f46292,initial+surname,ESPNcricinfo IPL 2027 squad page,False,True,False,10.83,6,tail,True,True,False,10.88,8,tail
+Krains Fuletra,India,False,Bowler,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),49c05e35,league initial+surname,retained_2027.pdf (official IPL),False,False,False,,0,,False,False,False,10.0,3,
+Nathan Ellis,Australia,True,Bowler,retained,2.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL),9eb1455b,exact,retained_2027.pdf (official IPL),True,False,False,8.8,5,lower,True,False,False,8.58,71,tail
+Nitish Kumar Reddy,India,False,All-Rounder,retained,6.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL),aad0c365,manual,ESPNcricinfo IPL 2027 squad page,False,False,False,5.06,35,middle,False,False,False,5.14,50,middle
+Pat Cummins,Australia,True,Bowler,retained,18.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL); country: Wikipedia,ded9240e,exact,ESPNcricinfo IPL 2027 squad page,True,True,False,8.0,43,lower,True,True,False,8.02,60,lower
+Praful Hinge,India,False,Bowler,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),ece7b6b3,manual,retained_2027.pdf (official IPL),False,False,False,10.0,2,,False,False,False,10.0,2,
+Sakib Hussain,India,False,Bowler,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),280fff14,exact,retained_2027.pdf (official IPL),False,False,False,11.0,1,,False,False,False,11.0,1,
+Salil Arora,India,False,Wicketkeeper,retained,1.5,Sunrisers Hyderabad,retained_2027.pdf (official IPL),d7423da1,exact,retained_2027.pdf (official IPL),False,False,False,6.36,11,middle,False,False,False,6.0,19,middle
+Shivang Kumar,India,False,Bowler,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),7b44eb3e,exact,retained_2027.pdf (official IPL),False,False,False,9.0,6,tail,False,False,False,5.77,13,top
+Smaran Ravichandran,India,False,Batter,retained,0.3,Sunrisers Hyderabad,retained_2027.pdf (official IPL),,name only matches other country,ESPNcricinfo IPL 2027 squad page,False,False,False,,0,,False,False,False,,0,
+T. Natarajan,India,False,Bowler,retained,5.0,Sunrisers Hyderabad,retained_2027.pdf (official IPL),ce794613,exact,retained_2027.pdf (official IPL),True,False,False,10.6,5,tail,True,False,False,10.6,5,tail

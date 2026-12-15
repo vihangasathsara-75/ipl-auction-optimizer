@@ -20,9 +20,9 @@ _balls = {}   # loaded once
 def load_balls():
     if _balls:
         return _balls
-    ipl = pd.read_csv(os.path.join(PROC, "deliveries_2020_2026.csv"))
-    t20 = pd.read_csv(os.path.join(PROC, "t20i_deliveries_2020_2026.csv"))
-    league = pd.read_csv(os.path.join(PROC, "league_deliveries_2020_2026.csv"),
+    ipl = pd.read_csv(os.path.join(PROC, "deliveries_2020_2026.csv.gz"))
+    t20 = pd.read_csv(os.path.join(PROC, "t20i_deliveries_2020_2026.csv.gz"))
+    league = pd.read_csv(os.path.join(PROC, "league_deliveries_2020_2026.csv.gz"),
                          usecols=[c for c in KEEP if c != "weight"] + ["weight", "super_over"])
     ipl, t20, league = ipl[~ipl.super_over].copy(), t20[~t20.super_over].copy(), league[~league.super_over].copy()
     ipl["match_id"] = "ipl_" + ipl["match_id"].astype(str)

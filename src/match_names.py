@@ -3,7 +3,7 @@
 import pandas as pd
 
 # Cricsheet people register, downloaded from https://cricsheet.org/register/
-REG = "/workspace/cricket-reels/data/cricsheet_register/"
+REG = "data/raw/register/"   # people.csv and names.csv from src/download_data.py
 
 
 def clean(s):

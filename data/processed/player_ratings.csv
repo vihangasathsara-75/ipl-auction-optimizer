@@ -1,0 +1,467 @@
+name,status,team,overseas,price_cr,primary_role,death_bowler,powerplay_bowler,finisher,usual_bat_bucket,death_bowler_score_adj,powerplay_bowler_score_adj,finisher_score_adj,batting_score_adj,bowling_score_adj,overall_rating,in_pool,excluded_reason
+Bevon Jacobs,auction_pool,,True,2.0,Batter,False,False,False,middle,,,,53.62,,53.62,True,
+Daryl Mitchell,auction_pool,,True,2.0,Batter,True,False,False,middle,49.48,,,59.31,35.05,59.31,True,
+Jake Fraser-McGurk,auction_pool,,True,2.0,Batter,False,False,False,opener,,,,53.5,,53.5,True,
+Karun Nair,auction_pool,,False,0.75,Batter,False,False,False,top,,,,51.18,,51.18,True,
+Pathum Nissanka,auction_pool,,True,0.75,Batter,False,False,False,opener,,,,50.55,,50.55,True,
+Shimron Hetmyer,auction_pool,,True,2.0,Batter,False,False,False,middle,,,,66.79,,66.79,True,
+Sineth Jayawardena,auction_pool,,True,0.75,Batter,False,False,False,,,,,,,,False,too few balls for role
+Ben Stokes,auction_pool,,True,2.0,All-Rounder,False,False,False,middle,,,,49.95,39.32,44.64,True,
+Deepak Hooda,auction_pool,,False,0.75,All-Rounder,False,False,False,middle,,,,35.86,51.55,43.7,True,
+Dian Forrester,auction_pool,,True,0.75,All-Rounder,False,False,True,middle,,,61.24,64.32,52.38,58.35,True,
+Duan Jansen,auction_pool,,True,1.0,All-Rounder,True,True,False,lower,51.32,63.44,,44.79,63.3,54.04,True,
+Nathan Smith,auction_pool,,True,1.0,All-Rounder,True,True,False,lower,38.79,52.16,,50.24,43.27,46.76,True,
+Rachin Ravindra,auction_pool,,True,2.0,All-Rounder,False,False,False,opener,,,,44.3,74.1,59.2,True,
+Shamar Springer,auction_pool,,True,0.75,All-Rounder,True,False,False,lower,42.99,,,50.7,42.36,46.53,True,
+Wanindu Hasaranga,auction_pool,,True,2.0,All-Rounder,False,False,True,lower,,,27.48,31.2,75.34,53.27,True,
+Connor Esterhuizen,auction_pool,,True,0.75,Wicketkeeper,False,False,False,middle,,,,41.72,,41.72,True,
+Kusal Mendis,auction_pool,,True,1.0,Wicketkeeper,False,False,False,opener,,,,55.62,,55.62,True,
+Rahul Tripathi,auction_pool,,False,0.75,Wicketkeeper,False,False,False,top,,,,49.07,,49.07,True,
+Shai Hope,auction_pool,,True,2.0,Wicketkeeper,False,False,False,top,,,,55.39,,55.39,True,
+Akash Deep,auction_pool,,False,1.0,Bowler,True,True,False,tail,41.78,37.78,,,33.14,33.14,True,
+Anrich Nortje,auction_pool,,True,2.0,Bowler,True,False,False,tail,67.02,,,36.42,71.98,71.98,True,
+Avesh Khan,auction_pool,,False,2.0,Bowler,True,True,False,tail,49.37,34.1,,48.59,47.53,47.53,True,
+Deepak Chahar,auction_pool,,False,2.0,Bowler,False,True,False,tail,,45.61,,45.33,52.05,52.05,True,
+Jaydev Unadkat,auction_pool,,False,1.0,Bowler,True,True,False,tail,45.59,38.56,,41.94,41.75,41.75,True,
+Matheesha Pathirana,auction_pool,,True,2.0,Bowler,True,False,False,tail,73.33,,,,69.88,69.88,True,
+Trent Boult,auction_pool,,True,2.0,Bowler,True,True,False,tail,45.99,74.89,,38.53,65.44,65.44,True,
+Tushar Deshpande,auction_pool,,False,1.0,Bowler,True,True,False,tail,42.28,34.7,,,38.76,38.76,True,
+Allah Mohammad Ghazanfar,auction_pool,,True,1.5,Bowler,False,True,False,tail,,56.8,,46.23,53.63,53.63,True,
+Arab Gul,auction_pool,,True,0.75,Bowler,False,False,False,,,,,,52.0,52.0,True,
+Maheesh Theekshana,auction_pool,,True,1.0,Bowler,False,True,False,tail,,43.62,,26.36,55.35,55.35,True,
+Mujeeb Ur Rahman,auction_pool,,True,2.0,Bowler,False,True,False,tail,,64.84,,35.68,70.38,70.38,True,
+Himmat Singh,auction_pool,,False,0.3,Batter,False,False,True,middle,,,53.04,55.97,,55.97,True,
+Mahipal Lomror,auction_pool,,False,0.4,Batter,False,False,False,middle,,,,50.33,46.33,50.33,True,
+Nitish Rana,auction_pool,,False,0.5,Batter,False,False,False,middle,,,,56.65,38.34,56.65,True,
+Pukhraj Mann,auction_pool,,False,0.3,Batter,False,False,False,middle,,,,56.95,,56.95,True,
+Sahil Parakh,auction_pool,,False,0.3,Batter,False,False,False,top,,,,55.34,,55.34,True,
+Shahrukh Khan,auction_pool,,False,0.3,Batter,False,False,True,middle,,,49.73,56.75,43.58,56.75,True,
+Uday Saharan,auction_pool,,False,0.3,Batter,False,False,False,top,,,,55.98,,55.98,True,
+Yash Dhull,auction_pool,,False,0.3,Batter,False,False,False,top,,,,55.42,,55.42,True,
+Khilan Patel,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Krish Bhagat,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,46.01,43.02,44.52,True,
+M Hemanth Reddy,auction_pool,,False,0.3,All-Rounder,False,False,False,opener,,,,56.38,,56.38,True,
+Manvanth Kumar,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,49.37,56.45,52.91,True,
+Nehal Wadhera,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,51.28,,51.28,True,
+Prashant Veer,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,47.45,54.33,50.89,True,
+Sukhdeep Singh Bajwa,auction_pool,,False,0.3,All-Rounder,False,True,False,tail,,50.59,,,51.24,51.24,True,
+Vikalp Tiwari,auction_pool,,False,0.3,All-Rounder,False,False,False,top,,,,58.52,,58.52,True,
+Abishek Porel,auction_pool,,False,0.4,Wicketkeeper,False,False,False,opener,,,,59.9,,59.9,True,
+Bipin Saurabh,auction_pool,,False,0.3,Wicketkeeper,False,False,False,opener,,,,50.14,,50.14,True,
+Mohammed Azharuddeen,auction_pool,,False,0.3,Wicketkeeper,False,False,False,opener,,,,62.2,,62.2,True,
+Ravi Singh,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,60.15,,60.15,True,
+SDNV Prasad,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,56.86,,56.86,True,
+Siddharth Joon,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Tejasvi Dahiya,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,58.24,,58.24,True,
+Yash Dalal,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Abhilash Shetty,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,54.96,54.96,True,
+Mohammed Izhar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Money Grewal,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Naman Tiwari,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Onkar Tarmale,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Pratyush Kumar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,49.3,49.3,True,
+Raj Limbani,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,54.48,54.48,True,
+Satyanarayana Raju,auction_pool,,False,0.3,Bowler,True,True,False,tail,54.17,55.77,,,55.84,55.84,True,
+Badal Rawat,auction_pool,,False,0.3,Bowler,False,False,False,tail,,,,,53.33,53.33,True,
+Bailapudi Yeswanth,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,55.87,55.87,True,
+Gurdeep Singh Sodhi,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Kartik Chadha,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,49.29,49.29,True,
+Kumar Kartikeya,auction_pool,,False,0.3,Bowler,False,False,False,tail,,,,,56.21,56.21,True,
+Mayank Markande,auction_pool,,False,0.3,Bowler,False,False,False,tail,,,,,34.03,34.03,True,
+Satvik Deswal,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Shivam Shukla,auction_pool,,False,0.3,Bowler,False,False,False,tail,,,,,50.38,50.38,True,
+Dan Lawrence,auction_pool,,True,2.0,All-Rounder,False,False,False,middle,,,,55.49,57.5,56.5,True,
+James Coles,auction_pool,,True,0.75,All-Rounder,False,False,False,middle,,,,63.44,43.31,53.38,True,
+Keemo Paul,auction_pool,,True,1.5,All-Rounder,True,False,True,lower,46.72,,40.41,33.91,31.76,32.84,True,
+Michael Bracewell,auction_pool,,True,2.0,All-Rounder,False,False,False,middle,,,,44.71,45.98,45.34,True,
+Nikhil Chaudhary,auction_pool,,True,1.0,All-Rounder,False,False,False,middle,,,,50.06,48.56,49.31,True,
+Tom Curran,auction_pool,,True,2.0,All-Rounder,True,False,True,lower,29.21,,43.06,43.8,41.57,42.68,True,
+Wiaan Mulder,auction_pool,,True,2.0,All-Rounder,False,True,False,middle,,41.11,,37.86,38.12,37.99,True,
+Will Sutherland,auction_pool,,True,0.75,All-Rounder,False,False,True,lower,,,32.35,38.59,35.82,37.2,True,
+Kuldeep Sen,auction_pool,,False,0.75,Bowler,True,True,False,,46.76,51.69,,,51.83,51.83,True,
+Mahli Beardman,auction_pool,,True,2.0,Bowler,False,False,False,,,,,,66.02,66.02,True,
+Riley Meredith,auction_pool,,True,1.5,Bowler,True,True,False,tail,66.85,62.76,,41.5,66.5,66.5,True,
+Shamar Joseph,auction_pool,,True,0.75,Bowler,True,False,False,tail,65.28,,,,46.18,46.18,True,
+Shivam Mavi,auction_pool,,False,0.75,Bowler,True,True,False,tail,47.28,56.53,,43.18,61.74,61.74,True,
+Sonny Baker,auction_pool,,True,2.0,Bowler,False,True,False,,,53.03,,,61.66,61.66,True,
+Spencer Johnson,auction_pool,,True,2.0,Bowler,False,True,False,tail,,65.7,,43.17,76.35,76.35,True,
+Umran Malik,auction_pool,,False,0.75,Bowler,False,False,False,tail,,,,,58.59,58.59,True,
+Aaryavir Sehwag,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Abhinav Manohar,auction_pool,,False,0.3,Batter,False,False,True,middle,,,51.99,40.4,,40.4,True,
+Ashwin Hebbar,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,61.26,,61.26,True,
+Atharva Taide,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,65.22,55.25,65.22,True,
+Balasubramaniam Sachin,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,56.94,,56.94,True,
+Kodimela Himateja,auction_pool,,False,0.3,Batter,False,False,False,middle,,,,61.27,,61.27,True,
+Shikhar Mohan,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Vihaan Malhotra,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,58.5,,58.5,True,
+Emanjot Singh Chahal,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,52.9,52.9,True,
+Karan Lal,auction_pool,,False,0.3,All-Rounder,False,False,False,opener,,,,54.58,57.32,55.95,True,
+Mangesh Yadav,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Md Kounain Quraishi,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,,,,False,too few balls for role
+Nachiket Bhute,auction_pool,,False,0.3,All-Rounder,False,True,False,middle,,49.8,,,51.9,51.9,True,
+Samant Jakhar,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,49.62,47.68,48.65,True,
+Sanvir Singh,auction_pool,,False,0.3,All-Rounder,False,False,True,middle,,,57.51,58.78,45.27,52.03,True,
+Yudhvir Singh,auction_pool,,False,0.3,All-Rounder,False,True,False,lower,,50.29,,,46.95,46.95,True,
+Andries Gous,auction_pool,,True,0.5,Wicketkeeper,False,False,False,opener,,,,59.75,,59.75,True,
+Aryan Juyal,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,50.16,,50.16,True,
+Harvansh Pangalia,auction_pool,,False,0.3,Wicketkeeper,False,False,False,top,,,,55.66,,55.66,True,
+Harvik Desai,auction_pool,,False,0.3,Wicketkeeper,False,False,False,opener,,,,49.47,,49.47,True,
+Kunal Chandela,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,45.55,,45.55,True,
+Kunal Singh Rathore,auction_pool,,False,0.3,Wicketkeeper,False,False,False,top,,,,54.19,,54.19,True,
+Robin Minz,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,,,,False,too few balls for role
+Ruchit Ahir,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,,,,False,too few balls for role
+Chetan Sakariya,auction_pool,,False,0.3,Bowler,True,True,False,tail,60.42,56.57,,,65.98,65.98,True,
+Harsh Raj,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,55.55,55.55,True,
+Ishant Sharma,auction_pool,,False,0.5,Bowler,False,True,False,tail,,59.3,,,52.86,52.86,True,
+M Nidheesh,auction_pool,,False,0.3,Bowler,False,True,False,,,50.78,,,50.05,50.05,True,
+Rishabh Rajput,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Safvan Patel,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Simarjeet Singh,auction_pool,,False,0.3,Bowler,False,True,False,tail,,48.9,,,48.98,48.98,True,
+Vivek Shelar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,51.31,51.31,True,
+Amit Kumar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Jhathavedh Subramanyan,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Karthik B Nair,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,52.46,52.46,True,
+Mohit Rathee,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Rahul Bhutra,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Rohan Bhutra,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Vignesh Puthur,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,48.36,48.36,True,
+Vishal Nishad,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Daniel Sams,auction_pool,,True,1.5,All-Rounder,True,True,True,lower,59.15,47.15,55.4,50.04,52.86,51.45,True,
+David Wiese,auction_pool,,True,1.5,All-Rounder,True,False,True,lower,36.05,,45.48,45.92,44.9,45.41,True,
+Matthew Forde,auction_pool,,True,1.25,All-Rounder,False,True,False,lower,,64.59,,41.65,62.54,52.1,True,
+Mohammad Nabi,auction_pool,,True,1.0,All-Rounder,False,False,True,middle,,,41.95,35.49,59.68,47.58,True,
+Nqobani Mokoena,auction_pool,,True,0.75,All-Rounder,False,False,False,,,,,,55.77,55.77,True,
+Roston Chase,auction_pool,,True,0.75,All-Rounder,False,False,False,middle,,,,39.76,64.16,51.96,True,
+Adam Milne,auction_pool,,True,2.0,Bowler,True,True,False,tail,51.53,63.68,,37.0,62.11,62.11,True,
+Blessing Muzarabani,auction_pool,,True,0.75,Bowler,True,True,False,tail,62.65,75.05,,41.42,77.45,77.45,True,
+Dilshan Madushanka,auction_pool,,True,0.75,Bowler,False,True,False,tail,,31.62,,44.67,41.71,41.71,True,
+Fazalhaq Farooqi,auction_pool,,True,2.0,Bowler,True,True,False,tail,56.18,62.06,,,64.9,64.9,True,
+Gerald Coetzee,auction_pool,,True,2.0,Bowler,True,True,False,lower,66.37,54.56,,35.78,61.53,61.53,True,
+Ottneil Baartman,auction_pool,,True,1.0,Bowler,True,False,False,tail,68.24,,,42.08,70.62,70.62,True,
+Umesh Yadav,auction_pool,,False,1.0,Bowler,False,True,False,tail,,51.22,,42.06,50.87,50.87,True,
+Will O'Rourke,auction_pool,,True,2.0,Bowler,False,True,False,tail,,51.5,,,57.2,57.2,True,
+Ajay Mandal,auction_pool,,False,0.3,Batter,False,False,False,middle,,,,45.86,46.46,45.86,True,
+Aman Mokhade,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,too few balls for role
+Ankit Kumar,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,63.37,,63.37,True,
+Anmolpreet Singh,auction_pool,,False,0.3,Batter,False,False,False,middle,,,,60.11,,60.11,True,
+Jay Jain,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Manan Vohra,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,46.75,,46.75,True,
+Paul Walter,auction_pool,,True,0.5,Batter,True,False,False,middle,46.67,,,55.99,38.49,55.99,True,
+Rahul Kumar,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,too few balls for role
+Arjun Rajput,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Ayush Vartak,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Deepesh Devendran,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Kartik Yadav,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Mohit Ulva,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+RS Ambrish,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Tripuresh Singh,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,,51.96,51.96,True,
+Varun Bisht,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,,,,False,too few balls for role
+Abhishek Pathak,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Aditya Raval,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Ashish Siwach,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Athish SR,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,no ball-by-ball data
+Dinesh Bana,auction_pool,,False,0.3,Wicketkeeper,False,False,False,middle,,,,,,,False,too few balls for role
+Hardik Tamore,auction_pool,,False,0.3,Wicketkeeper,False,False,False,opener,,,,49.13,,49.13,True,
+Rituraj Sharma,auction_pool,,False,0.3,Wicketkeeper,False,False,False,,,,,,,,False,unsure name match (left out)
+Tushar Raheja,auction_pool,,False,0.3,Wicketkeeper,False,False,False,opener,,,,,,,False,too few balls for role
+Jakeem Pollard,auction_pool,,True,0.4,Bowler,False,False,False,,,,,,52.63,52.63,True,
+KM Asif,auction_pool,,False,0.3,Bowler,True,True,False,,40.08,42.3,,,38.15,38.15,True,
+Kuldip Yadav,auction_pool,,False,0.3,Bowler,False,False,False,tail,,,,,44.41,44.41,True,
+Navpreet Singh,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Pranav Ragavendra,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Sahil Bhaskar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Sayan Ghosh,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,59.83,59.83,True,
+Tom Balkin,auction_pool,,True,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Aniket Rahal,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Jassinder Singh,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,unsure name match (left out)
+Jikku Bright,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Jishan Adil,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Khairullah Nikmal,auction_pool,,True,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Mayur Patel,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,unsure name match (left out)
+Ramesh Kumar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,unsure name match (left out)
+Tejpreet Singh,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Chris Green,auction_pool,,True,0.75,All-Rounder,False,True,False,lower,,59.34,,38.14,58.75,48.44,True,
+Dunith Wellalage,auction_pool,,True,1.0,All-Rounder,False,False,True,lower,,,38.49,37.31,67.66,52.48,True,
+Eathan Bosch,auction_pool,,True,0.75,All-Rounder,False,True,False,lower,,51.36,,34.46,56.77,45.62,True,
+Jason Smith,auction_pool,,True,0.75,All-Rounder,False,False,False,middle,,,,41.77,,41.77,True,
+Zak Foulkes,auction_pool,,True,1.0,All-Rounder,False,True,False,lower,,53.01,,,50.53,50.53,True,
+Billy Stanlake,auction_pool,,True,1.25,Bowler,False,True,False,tail,,31.63,,,44.92,44.92,True,
+Dushmantha Chameera,auction_pool,,True,1.0,Bowler,True,True,False,tail,44.73,34.62,,31.95,54.87,54.87,True,
+Kwena Maphaka,auction_pool,,True,0.75,Bowler,True,True,False,tail,37.85,33.44,,44.29,32.64,32.64,True,
+Lizaad Williams,auction_pool,,True,0.75,Bowler,True,True,False,tail,48.16,51.01,,41.4,50.73,50.73,True,
+Matthew Fisher,auction_pool,,True,1.0,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Aarya Desai,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,47.36,,47.36,True,
+Adarsh Singh,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,too few balls for role
+Danish Malewar,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,48.82,,48.82,True,
+Parth Choudhary,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Rohan Kunnummal,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,57.1,,57.1,True,
+Sachin Yadav,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,unsure name match (left out)
+Salman Nizar,auction_pool,,False,0.3,Batter,False,False,False,middle,,,,57.73,,57.73,True,
+Yajas Sharma,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,unsure name match (left out)
+Aman Bhadoriya,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Arjun Azad,auction_pool,,False,0.3,All-Rounder,False,False,False,opener,,,,53.31,,53.31,True,
+Aryaman Singh,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,55.25,55.25,True,
+Maxwell Swaminathan,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,54.16,54.16,True,
+Pugazhendi Akash,auction_pool,,False,0.3,All-Rounder,False,False,False,top,,,,52.75,50.2,51.48,True,
+Ritik Tada,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Sunny Sandhu,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Yash Kadam,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,56.14,52.91,54.52,True,
+Anshuman Hooda,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Arbind Rai,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,unsure name match (left out)
+Atif Mushtaq,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Ishant Bhardwaj,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+JJ Basson,auction_pool,,True,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Rakshan Readdi,auction_pool,,False,0.3,Bowler,False,True,False,,,50.39,,,57.44,57.44,True,
+Vidwath Kaverappa,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,59.45,59.45,True,
+Vijay Kumar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Blair Tickner,auction_pool,,True,1.0,Bowler,False,False,False,,,,,,33.39,33.39,True,
+Jayden Seales,auction_pool,,True,1.5,Bowler,False,True,False,tail,,31.98,,,45.54,45.54,True,
+Matthew Potts,auction_pool,,True,0.75,Bowler,True,True,False,tail,57.64,49.15,,44.39,61.92,61.92,True,
+Reece Topley,auction_pool,,True,0.75,Bowler,True,True,False,tail,61.23,61.39,,40.76,64.73,64.73,True,
+Richard Gleeson,auction_pool,,True,1.5,Bowler,True,True,False,tail,68.43,64.47,,,69.07,69.07,True,
+Anirudh Singh,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Anmol Sharma,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,unsure name match (left out)
+Matthew de Villiers,auction_pool,,True,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Musaif Ajaz,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Rahul Raj Namala,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,too few balls for role
+Atharva Ankolekar,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,50.34,59.56,54.95,True,
+Daksh Kamra,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Dev Lakra,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Eden Apple Tom,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Jordan Thompson,auction_pool,,True,0.5,All-Rounder,True,False,True,lower,46.52,,45.79,53.56,40.15,46.86,True,
+Madhav Singh Pathania,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Sairaj Patil,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,54.87,48.0,51.44,True,
+Swapnil Singh,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,45.05,53.81,49.43,True,
+Divansh Rawat,auction_pool,,False,0.5,Bowler,False,False,False,,,,,,,,False,unsure name match (left out)
+Ganesh Suthar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Jitender Rana,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Lalit Yadav,auction_pool,,False,0.3,Bowler,False,False,False,middle,,,,41.85,41.79,41.79,True,
+Manit Jasrotia,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Parush Mandal,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Dheeraj Kumar,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+S Sooraj Varma,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Shubham Khajuria,auction_pool,,False,0.3,Batter,False,False,False,opener,,,,47.38,,47.38,True,
+Sumeir Zaveri,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Yash Bhatia,auction_pool,,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Aman Khan,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,40.94,44.45,42.7,True,
+Atit Sheth,auction_pool,,False,0.3,All-Rounder,False,True,False,lower,,56.22,,47.2,63.42,55.31,True,
+Chiragvir Dhindsa,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,,54.43,54.43,True,
+Hrithik Shokeen,auction_pool,,False,0.3,All-Rounder,False,False,False,tail,,,,46.03,44.07,45.05,True,
+Mayank Rawat,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Praveen Dubey,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,44.82,42.21,43.52,True,
+Tanush Kotian,auction_pool,,False,0.3,All-Rounder,False,False,False,tail,,,,47.47,63.5,55.48,True,
+Yuvraj Chaudhary,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,52.32,45.34,48.83,True,
+Ajay Yadav,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Gideon Peters,auction_pool,,True,0.3,Bowler,False,False,False,,,,,,60.42,60.42,True,
+Harsh Tanna,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Irfan Umair,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Sayed Irfan Aftab,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Sunil Kumar,auction_pool,,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Divyansh Joshi,auction_pool,,False,0.3,All-Rounder,False,False,False,opener,,,,49.16,,49.16,True,
+Kartik Siddhu,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+R Rajkumar,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,50.81,48.6,49.7,True,
+Rajandeep Singh,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,,,,False,too few balls for role
+Sammar Gajjar,auction_pool,,False,0.3,All-Rounder,False,False,False,middle,,,,46.7,47.35,47.03,True,
+Shubhang Hegde,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,48.99,48.99,True,
+Vanshaj Sharma,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,53.34,53.34,True,
+Yash Dabas,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Amshi de Silva,auction_pool,,True,0.4,All-Rounder,False,False,False,tail,,,,,47.57,47.57,True,
+Aryan Pandey,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,unsure name match (left out)
+Ashwanth Valthapa,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Harsh Tyagi,auction_pool,,False,0.3,All-Rounder,False,False,False,lower,,,,55.27,47.95,51.61,True,
+Luckyraj Vaghela,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Mopada Ravikiran,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Rohit Kumar,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,unsure name match (left out)
+Yash Rathod,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Ankit Dabas,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Irfan ul-Haq,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Jitender Pal,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Jonty Sidhu,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,too few balls for role
+Pavan Shankar,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Rohan Rana,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Siddhant Bansal,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,no ball-by-ball data
+Sumit Sharma,auction_pool,,False,0.3,All-Rounder,False,False,False,,,,,,,,False,unsure name match (left out)
+Akeal Hosein,retained,Chennai Super Kings,True,2.0,Bowler,False,True,False,lower,,53.44,,28.16,66.74,66.74,True,
+Anshul Kamboj,retained,Chennai Super Kings,False,3.4,Bowler,True,True,False,tail,53.77,37.41,,49.78,50.08,50.08,True,
+Ayush Mhatre,retained,Chennai Super Kings,False,0.3,Batter,False,False,False,top,,,,68.44,,68.44,True,
+Dewald Brevis,retained,Chennai Super Kings,True,2.2,Batter,False,False,False,middle,,,,69.38,,69.38,True,
+Gurjapneet Singh,retained,Chennai Super Kings,False,2.2,Bowler,False,False,False,tail,,,,,40.35,40.35,True,
+Jack Edwards,retained,Chennai Super Kings,True,3.0,All-Rounder,False,True,False,middle,,51.89,,32.7,61.48,47.09,True,
+Jamie Overton,retained,Chennai Super Kings,True,1.5,All-Rounder,True,False,True,lower,66.41,,43.88,53.92,60.16,57.04,True,
+Kartik Sharma,retained,Chennai Super Kings,False,14.2,Batter,False,False,False,middle,,,,61.31,,61.31,True,
+Liam Livingstone,retained,Chennai Super Kings,True,6.0,Batter,False,False,False,middle,,,,62.4,39.83,62.4,True,
+Mukesh Choudhary,retained,Chennai Super Kings,False,0.3,Bowler,True,True,False,tail,41.46,45.53,,,49.38,49.38,True,
+Noor Ahmad,retained,Chennai Super Kings,True,10.0,Bowler,False,False,False,tail,,,,35.49,71.18,71.18,True,
+Rahul Chahar,retained,Chennai Super Kings,False,5.2,Bowler,False,False,False,tail,,,,37.99,48.05,48.05,True,
+Ramakrishna Ghosh,retained,Chennai Super Kings,False,0.3,Batter,False,False,False,middle,,,,,45.87,,False,too few balls for role
+Ruturaj Gaikwad,retained,Chennai Super Kings,False,18.0,Batter,False,False,False,opener,,,,63.54,,63.54,True,
+Sanju Samson,retained,Chennai Super Kings,False,18.0,Wicketkeeper,False,False,False,top,,,,81.27,,81.27,True,
+Sarfaraz Khan,retained,Chennai Super Kings,False,0.75,Batter,False,False,False,middle,,,,45.4,,45.4,True,
+Shivam Dube,retained,Chennai Super Kings,False,12.0,All-Rounder,False,False,False,middle,,,,71.45,31.42,51.44,True,
+Shreyas Gopal,retained,Chennai Super Kings,False,0.3,All-Rounder,False,False,False,lower,,,,43.24,30.12,36.68,True,
+Urvil Patel,retained,Chennai Super Kings,False,0.3,Wicketkeeper,False,False,False,opener,,,,59.67,,59.67,True,
+Ashutosh Sharma,retained,Delhi Capitals,False,3.8,Batter,False,False,False,lower,,,,69.61,,69.61,True,
+Auqib Dar,retained,Delhi Capitals,False,8.4,All-Rounder,False,False,False,lower,,,,,43.18,43.18,True,
+Axar Patel,retained,Delhi Capitals,False,16.5,All-Rounder,False,False,True,lower,,,29.47,36.45,54.98,45.72,True,
+David Miller,retained,Delhi Capitals,True,2.0,Batter,False,False,False,middle,,,,62.9,,62.9,True,
+KL Rahul,retained,Delhi Capitals,False,14.0,Batter,False,False,False,opener,,,,67.18,,67.18,True,
+Kyle Jamieson,retained,Delhi Capitals,True,2.0,Bowler,False,True,False,tail,,31.87,,37.9,36.84,36.84,True,
+Lungisani Ngidi,retained,Delhi Capitals,True,2.0,Bowler,True,True,False,tail,62.62,43.66,,38.07,53.72,53.72,True,
+Madhav Tiwari,retained,Delhi Capitals,False,0.4,Batter,False,False,False,,,,,,50.05,,False,too few balls for role
+Mukesh Kumar,retained,Delhi Capitals,False,8.0,Bowler,True,True,False,tail,29.84,30.07,,,36.11,36.11,True,
+Prithvi Shaw,retained,Delhi Capitals,False,0.75,Batter,False,False,False,opener,,,,61.91,,61.91,True,
+Rishabh Pant,retained,Delhi Capitals,False,15.0,Wicketkeeper,False,False,False,middle,,,,51.41,,51.41,True,
+Sameer Rizvi,retained,Delhi Capitals,False,0.95,Batter,False,False,False,middle,,,,70.35,,70.35,True,
+Tripurana Vijay,retained,Delhi Capitals,False,0.3,Bowler,False,False,False,,,,,,44.53,44.53,True,
+Tristan Stubbs,retained,Delhi Capitals,True,10.0,Wicketkeeper,False,False,True,middle,,,75.37,67.86,41.43,67.86,True,
+Vipraj Nigam,retained,Delhi Capitals,False,0.5,Bowler,False,False,False,lower,,,,53.3,33.51,33.51,True,
+Zeeshan Ansari,retained,Delhi Capitals,False,0.4,Bowler,False,False,False,,,,,,30.82,30.82,True,
+Anuj Rawat,retained,Gujarat Titans,False,0.3,Wicketkeeper,False,False,False,opener,,,,40.52,,40.52,True,
+Ashok Sharma,retained,Gujarat Titans,False,0.9,Bowler,False,False,False,,,,,,45.05,45.05,True,
+Glenn Phillips,retained,Gujarat Titans,True,2.0,Batter,False,False,False,middle,,,,72.88,39.98,72.88,True,
+Gurnoor Singh Brar,retained,Gujarat Titans,False,1.3,Bowler,False,False,False,,,,,,,,False,too few balls for role
+Harshal Patel,retained,Gujarat Titans,False,4.0,Bowler,True,False,False,tail,72.53,,,32.29,52.33,52.33,True,
+Jason Holder,retained,Gujarat Titans,True,7.0,All-Rounder,True,True,True,lower,56.45,38.25,45.09,41.53,56.25,48.89,True,
+Jayant Yadav,retained,Gujarat Titans,False,0.75,All-Rounder,False,False,False,tail,,,,47.02,53.83,50.42,True,
+Jos Buttler,retained,Gujarat Titans,True,15.75,Wicketkeeper,False,False,False,opener,,,,82.79,,82.79,True,
+Kagiso Rabada,retained,Gujarat Titans,True,10.75,Bowler,True,True,False,tail,53.38,60.0,,30.58,63.93,63.93,True,
+Kumar Kushagra,retained,Gujarat Titans,False,0.65,Wicketkeeper,False,False,False,lower,,,,,,,False,too few balls for role
+Manav Suthar,retained,Gujarat Titans,False,0.3,Bowler,False,False,False,tail,,,,,57.13,57.13,True,
+Mohammad Siraj,retained,Gujarat Titans,False,12.25,Bowler,True,True,False,tail,57.28,60.7,,38.33,61.84,61.84,True,
+Mohd. Arshad Khan,retained,Gujarat Titans,False,1.3,All-Rounder,False,True,False,lower,,33.43,,48.18,37.19,42.68,True,
+Nishant Sindhu,retained,Gujarat Titans,False,0.3,Batter,False,False,False,middle,,,,41.84,51.48,41.84,True,
+Prasidh Krishna,retained,Gujarat Titans,False,9.5,Bowler,True,True,False,tail,49.68,50.96,,,55.89,55.89,True,
+R. Sai Kishore,retained,Gujarat Titans,False,2.0,Bowler,False,False,False,lower,,,,43.98,68.54,68.54,True,
+Rahul Tewatia,retained,Gujarat Titans,False,4.0,All-Rounder,False,False,True,middle,,,55.78,50.81,42.53,46.67,True,
+Rashid Khan,retained,Gujarat Titans,True,18.0,All-Rounder,False,False,False,lower,,,,42.36,69.58,55.97,True,
+Sai Sudharsan,retained,Gujarat Titans,False,8.5,Batter,False,False,False,opener,,,,79.69,,79.69,True,
+Shubman Gill,retained,Gujarat Titans,False,16.5,Batter,False,False,False,opener,,,,74.15,,74.15,True,
+Tom Banton,retained,Gujarat Titans,True,2.0,Batter,False,False,False,opener,,,,54.76,,54.76,True,
+Washington Sundar,retained,Gujarat Titans,False,3.2,All-Rounder,False,False,True,middle,,,43.2,39.34,47.79,43.56,True,
+Angkrish Raghuvanshi,retained,Kolkata Knight Riders,False,3.0,Batter,False,False,False,top,,,,69.06,,69.06,True,
+Anukul Roy,retained,Kolkata Knight Riders,False,0.4,All-Rounder,False,False,False,middle,,,,44.69,47.77,46.23,True,
+Cameron Green,retained,Kolkata Knight Riders,True,25.2,Batter,False,False,False,middle,,,,75.04,33.06,75.04,True,
+Finn Allen,retained,Kolkata Knight Riders,True,2.0,Batter,False,False,False,opener,,,,80.89,,80.89,True,
+Harshit Rana,retained,Kolkata Knight Riders,False,4.0,Bowler,True,True,False,tail,48.27,44.02,,38.21,47.76,47.76,True,
+Kartik Tyagi,retained,Kolkata Knight Riders,False,0.3,Bowler,True,False,False,tail,48.95,,,,36.08,36.08,True,
+Manish Pandey,retained,Kolkata Knight Riders,False,0.75,Batter,False,False,False,top,,,,48.45,,48.45,True,
+Prashant Solanki,retained,Kolkata Knight Riders,False,0.3,Bowler,False,False,False,,,,,,42.97,42.97,True,
+Ramandeep Singh,retained,Kolkata Knight Riders,False,4.0,Batter,False,False,True,lower,,,57.34,55.3,45.6,55.3,True,
+Rinku Singh,retained,Kolkata Knight Riders,False,13.0,Batter,False,False,True,middle,,,82.8,82.22,,82.22,True,
+Rovman Powell,retained,Kolkata Knight Riders,True,1.5,Batter,False,False,False,middle,,,,61.32,30.49,61.32,True,
+Sarthak Ranjan,retained,Kolkata Knight Riders,False,0.3,Batter,False,False,False,,,,,,,,False,too few balls for role
+Saurabh Dubey,retained,Kolkata Knight Riders,False,0.3,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Sunil Narine,retained,Kolkata Knight Riders,True,12.0,All-Rounder,False,False,False,opener,,,,51.48,68.43,59.96,True,
+Tim Seifert,retained,Kolkata Knight Riders,True,1.5,Wicketkeeper,False,False,False,opener,,,,57.75,,57.75,True,
+Vaibhav Arora,retained,Kolkata Knight Riders,False,1.8,Bowler,False,True,False,tail,,40.15,,,49.09,49.09,True,
+Varun Chakaravarthy,retained,Kolkata Knight Riders,False,12.0,Bowler,False,False,False,tail,,,,40.39,68.93,68.93,True,
+Abdul Samad,retained,Lucknow Super Giants,False,4.2,Batter,False,False,True,middle,,,52.43,59.37,40.44,59.37,True,
+Aiden Markram,retained,Lucknow Super Giants,True,2.0,Batter,False,False,False,middle,,,,64.39,37.2,64.39,True,
+Akash Singh,retained,Lucknow Super Giants,False,0.3,Bowler,False,True,False,,,42.49,,,40.93,40.93,True,
+Akshat Raghuwanshi,retained,Lucknow Super Giants,False,2.2,Batter,False,False,False,middle,,,,49.2,,49.2,True,
+Arjun Tendulkar,retained,Lucknow Super Giants,False,0.3,Bowler,False,True,False,tail,,55.51,,,58.1,58.1,True,
+Arshin Kulkarni,retained,Lucknow Super Giants,False,0.3,Batter,False,False,False,opener,,,,44.19,,44.19,True,
+Ayush Badoni,retained,Lucknow Super Giants,False,4.0,All-Rounder,False,False,True,middle,,,48.96,54.79,51.04,52.92,True,
+Digvesh Rathi,retained,Lucknow Super Giants,False,0.3,Bowler,False,False,False,tail,,,,,36.02,36.02,True,
+Josh Inglis,retained,Lucknow Super Giants,True,8.6,Wicketkeeper,False,False,False,middle,,,,71.7,,71.7,True,
+Kuldeep Yadav,retained,Lucknow Super Giants,False,13.25,Bowler,False,False,False,tail,,,,31.34,61.54,61.54,True,
+Mayank Yadav,retained,Lucknow Super Giants,False,11.0,Bowler,False,True,False,tail,,56.0,,,53.62,53.62,True,
+Mitchell Marsh,retained,Lucknow Super Giants,True,3.4,All-Rounder,False,False,False,opener,,,,78.2,62.97,70.59,True,
+Mohsin Khan,retained,Lucknow Super Giants,False,4.0,Bowler,False,True,False,tail,,64.67,,,67.84,67.84,True,
+Mukul Choudhary,retained,Lucknow Super Giants,False,2.6,Batter,False,False,False,lower,,,,52.46,,52.46,True,
+Nicholas Pooran,retained,Lucknow Super Giants,True,21.0,Wicketkeeper,False,False,False,middle,,,,76.57,,76.57,True,
+Prince Yadav,retained,Lucknow Super Giants,False,0.3,Bowler,True,False,False,tail,35.96,,,,27.4,27.4,True,
+Sam Curran,retained,Lucknow Super Giants,True,2.4,All-Rounder,True,True,False,middle,40.74,27.07,,48.8,34.84,41.82,True,
+Shahbaz Ahmed,retained,Lucknow Super Giants,False,2.4,All-Rounder,False,False,True,middle,,,36.83,37.2,27.2,32.2,True,
+Arshdeep Singh,retained,Mumbai Indians,False,18.0,Bowler,True,True,False,tail,62.07,53.82,,35.92,60.26,60.26,True,
+Ashwani Kumar,retained,Mumbai Indians,False,0.3,Bowler,False,False,False,,,,,,44.88,44.88,True,
+Corbin Bosch,retained,Mumbai Indians,True,0.75,All-Rounder,True,False,True,lower,69.5,,37.05,30.88,61.3,46.09,True,
+Jasprit Bumrah,retained,Mumbai Indians,False,18.0,Bowler,True,True,False,tail,76.04,72.94,,,83.27,83.27,True,
+Mitchell Santner,retained,Mumbai Indians,True,2.0,All-Rounder,False,False,True,lower,,,35.17,37.77,60.57,49.17,True,
+Naman Dhir,retained,Mumbai Indians,False,5.25,Batter,False,False,False,top,,,,69.61,37.88,69.61,True,
+Quinton de Kock,retained,Mumbai Indians,True,1.0,Wicketkeeper,False,False,False,opener,,,,66.53,,66.53,True,
+Raghu Sharma,retained,Mumbai Indians,False,0.3,Bowler,False,False,False,,,,,,40.25,40.25,True,
+Raj Angad Bawa,retained,Mumbai Indians,False,0.3,All-Rounder,False,False,False,middle,,,,,,,False,too few balls for role
+Rohit Sharma,retained,Mumbai Indians,False,16.3,Batter,False,False,False,opener,,,,54.47,,54.47,True,
+Ryan Rickelton,retained,Mumbai Indians,True,1.0,Wicketkeeper,False,False,False,opener,,,,83.39,,83.39,True,
+Shardul Thakur,retained,Mumbai Indians,False,2.0,All-Rounder,True,False,False,lower,53.32,,,37.57,37.52,37.54,True,
+Sherfane Rutherford,retained,Mumbai Indians,True,2.6,Batter,False,False,True,middle,,,71.11,63.3,49.63,63.3,True,
+Suryakumar Yadav,retained,Mumbai Indians,False,16.35,Batter,False,False,False,middle,,,,86.35,,86.35,True,
+Tilak Varma,retained,Mumbai Indians,False,8.0,All-Rounder,False,False,False,middle,,,,78.09,55.28,66.68,True,
+Will Jacks,retained,Mumbai Indians,True,5.25,Batter,False,True,False,opener,,51.56,,73.06,56.67,73.06,True,
+Azmatullah Omarzai,retained,Punjab Kings,True,2.4,All-Rounder,True,True,True,middle,38.68,48.84,52.38,47.09,50.08,48.58,True,
+Ben Dwarshuis,retained,Punjab Kings,True,4.4,Bowler,True,True,False,lower,72.2,64.6,,46.3,66.94,66.94,True,
+Cooper Connolly,retained,Punjab Kings,True,3.0,Batter,False,False,False,top,,,,61.61,67.75,61.61,True,
+Hardik Pandya,retained,Punjab Kings,False,18.0,All-Rounder,False,False,True,middle,,,56.03,63.87,42.9,53.38,True,
+Harnoor Pannu,retained,Punjab Kings,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Harpreet Brar,retained,Punjab Kings,False,1.5,Bowler,False,False,False,lower,,,,38.22,57.73,57.73,True,
+Marco Jansen,retained,Punjab Kings,True,7.0,All-Rounder,False,True,False,lower,,69.25,,41.01,61.88,51.44,True,
+Marcus Stoinis,retained,Punjab Kings,True,11.0,Batter,False,False,False,middle,,,,62.33,40.37,62.33,True,
+Musheer Khan,retained,Punjab Kings,False,0.3,Batter,False,False,False,top,,,,54.84,49.32,54.84,True,
+Prabhsimran Singh,retained,Punjab Kings,False,4.0,Wicketkeeper,False,False,False,opener,,,,76.71,,76.71,True,
+Priyansh Arya,retained,Punjab Kings,False,3.8,Batter,False,False,False,opener,,,,77.87,,77.87,True,
+Shashank Singh,retained,Punjab Kings,False,5.5,All-Rounder,False,False,True,middle,,,70.02,72.36,42.39,57.38,True,
+Shreyas Iyer,retained,Punjab Kings,False,26.75,Batter,False,False,False,middle,,,,74.39,,74.39,True,
+Suryansh Shedge,retained,Punjab Kings,False,0.3,Batter,False,False,False,lower,,,,56.71,41.81,56.71,True,
+Vishnu Vinod,retained,Punjab Kings,False,0.95,Batter,False,False,False,middle,,,,54.65,,54.65,True,
+Vyshak Vijaykumar,retained,Punjab Kings,False,1.8,Bowler,True,False,False,tail,43.58,,,,29.86,29.86,True,
+Xavier Bartlett,retained,Punjab Kings,True,0.8,Bowler,True,True,False,lower,59.05,45.55,,33.58,53.34,53.34,True,
+Yash Thakur,retained,Punjab Kings,False,1.6,Bowler,True,True,False,,50.69,49.89,,,45.33,45.33,True,
+Yuzvendra Chahal,retained,Punjab Kings,False,18.0,Bowler,False,False,False,tail,,,,,52.27,52.27,True,
+Aman Rao Perala,retained,Rajasthan Royals,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+Brijesh Sharma,retained,Rajasthan Royals,False,0.3,Bowler,True,False,False,tail,58.16,,,,38.61,38.61,True,
+Dasun Shanaka,retained,Rajasthan Royals,True,2.0,All-Rounder,False,False,True,middle,,,61.72,50.88,42.94,46.91,True,
+Dhruv Jurel,retained,Rajasthan Royals,False,14.0,Wicketkeeper,False,False,True,middle,,,57.43,69.86,,69.86,True,
+Donovan Ferreira,retained,Rajasthan Royals,True,1.0,Batter,False,False,True,middle,,,68.43,65.19,52.5,65.19,True,
+Jofra Archer,retained,Rajasthan Royals,True,12.5,Bowler,True,True,False,lower,53.69,66.55,,48.02,67.76,67.76,True,
+Lhuan-dre Pretorius,retained,Rajasthan Royals,True,0.3,Wicketkeeper,False,False,False,opener,,,,63.6,,63.6,True,
+Manimaran Siddharth,retained,Rajasthan Royals,False,0.75,Bowler,False,False,False,,,,,,53.79,53.79,True,
+Mohammed Shami,retained,Rajasthan Royals,False,8.0,Bowler,False,True,False,tail,,72.53,,41.23,62.53,62.53,True,
+Nandre Burger,retained,Rajasthan Royals,True,3.5,Bowler,False,True,False,tail,,50.6,,38.27,48.15,48.15,True,
+Ravi Bishnoi,retained,Rajasthan Royals,False,7.2,Bowler,False,False,False,tail,,,,36.65,60.59,60.59,True,
+Ravindra Jadeja,retained,Rajasthan Royals,False,14.0,All-Rounder,False,False,True,middle,,,50.28,67.74,44.54,56.14,True,
+Riyan Parag,retained,Rajasthan Royals,False,14.0,Batter,False,False,False,middle,,,,64.95,36.69,64.95,True,
+Sandeep Sharma,retained,Rajasthan Royals,False,4.0,Bowler,True,True,False,tail,26.98,50.36,,,42.52,42.52,True,
+Shubham Dubey,retained,Rajasthan Royals,False,0.8,Batter,False,False,True,lower,,,55.97,51.62,,51.62,True,
+Sushant Mishra,retained,Rajasthan Royals,False,0.9,Bowler,False,False,False,,,,,,,,False,no ball-by-ball data
+Vaibhav Sooryavanshi,retained,Rajasthan Royals,False,1.1,Batter,False,False,False,opener,,,,79.55,,79.55,True,
+Yash Raj Punja,retained,Rajasthan Royals,False,0.3,Bowler,False,False,False,,,,,,38.44,38.44,True,
+Yashasvi Jaiswal,retained,Rajasthan Royals,False,18.0,Batter,False,False,False,opener,,,,76.74,,76.74,True,
+Abhinandan Singh,retained,Royal Challengers Bengaluru,False,0.3,Bowler,False,False,False,,,,,,43.95,43.95,True,
+Bhuvneshwar Kumar,retained,Royal Challengers Bengaluru,False,10.75,Bowler,True,True,False,tail,40.41,75.01,,33.17,63.14,63.14,True,
+Devdutt Padikkal,retained,Royal Challengers Bengaluru,False,2.0,Batter,False,False,False,opener,,,,45.92,,45.92,True,
+Jacob Duffy,retained,Royal Challengers Bengaluru,True,2.0,Bowler,True,True,False,tail,57.41,56.18,,,65.81,65.81,True,
+Jitesh Sharma,retained,Royal Challengers Bengaluru,False,11.0,Wicketkeeper,False,False,True,middle,,,68.22,68.37,,68.37,True,
+Jordan Cox,retained,Royal Challengers Bengaluru,True,0.75,Batter,False,False,False,middle,,,,46.2,,46.2,True,
+Josh Hazlewood,retained,Royal Challengers Bengaluru,True,12.5,Bowler,False,True,False,tail,,78.89,,,74.04,74.04,True,
+Kanishk Chouhan,retained,Royal Challengers Bengaluru,False,0.3,Bowler,False,False,False,,,,,,53.38,53.38,True,
+Krunal Pandya,retained,Royal Challengers Bengaluru,False,5.75,All-Rounder,False,False,False,middle,,,,37.66,49.82,43.74,True,
+Nuwan Thushara,retained,Royal Challengers Bengaluru,True,1.6,Bowler,True,True,False,tail,46.11,65.32,,,64.03,64.03,True,
+Phil Salt,retained,Royal Challengers Bengaluru,True,11.5,Batter,False,False,False,opener,,,,77.36,,77.36,True,
+Rajat Patidar,retained,Royal Challengers Bengaluru,False,11.0,Batter,False,False,False,middle,,,,83.05,,83.05,True,
+Rasikh Dar,retained,Royal Challengers Bengaluru,False,6.0,Bowler,True,True,False,tail,66.02,34.04,,47.14,45.73,45.73,True,
+Romario Shepherd,retained,Royal Challengers Bengaluru,True,1.5,All-Rounder,True,False,False,lower,37.89,,,61.54,33.41,47.47,True,
+Suyash Sharma,retained,Royal Challengers Bengaluru,False,2.6,Bowler,False,False,False,,,,,,42.87,42.87,True,
+Tim David,retained,Royal Challengers Bengaluru,True,3.0,Batter,False,False,True,middle,,,79.11,81.43,37.8,81.43,True,
+Venkatesh Iyer,retained,Royal Challengers Bengaluru,False,7.0,Batter,False,False,False,opener,,,,68.35,50.33,68.35,True,
+Vicky Ostwal,retained,Royal Challengers Bengaluru,False,0.3,Bowler,False,False,False,,,,,,56.89,56.89,True,
+Virat Kohli,retained,Royal Challengers Bengaluru,False,21.0,Batter,False,False,False,opener,,,,67.7,,67.7,True,
+Yash Dayal,retained,Royal Challengers Bengaluru,False,5.0,Bowler,True,True,False,tail,41.63,28.03,,,40.89,40.89,True,
+Abhishek Sharma,retained,Sunrisers Hyderabad,False,14.0,All-Rounder,False,True,False,opener,,41.27,,83.8,38.53,61.16,True,
+Aniket Verma,retained,Sunrisers Hyderabad,False,0.3,Batter,False,False,False,middle,,,,53.69,,53.69,True,
+Brydon Carse,retained,Sunrisers Hyderabad,True,1.0,All-Rounder,False,True,True,lower,,60.9,38.36,42.23,51.89,47.06,True,
+Eshan Malinga,retained,Sunrisers Hyderabad,True,1.2,Bowler,True,False,False,tail,54.05,,,,45.49,45.49,True,
+Harsh Dubey,retained,Sunrisers Hyderabad,False,0.3,All-Rounder,False,False,False,lower,,,,,44.52,44.52,True,
+Heinrich Klaasen,retained,Sunrisers Hyderabad,True,23.0,Wicketkeeper,False,False,False,middle,,,,86.79,,86.79,True,
+Ishan Kishan,retained,Sunrisers Hyderabad,False,11.25,Wicketkeeper,False,False,False,opener,,,,73.34,,73.34,True,
+Khaleel Ahmed,retained,Sunrisers Hyderabad,False,4.8,Bowler,True,True,False,tail,42.61,47.92,,,51.39,51.39,True,
+Krains Fuletra,retained,Sunrisers Hyderabad,False,0.3,Bowler,False,False,False,,,,,,58.86,58.86,True,
+Nathan Ellis,retained,Sunrisers Hyderabad,True,2.0,Bowler,True,False,False,tail,70.21,,,29.66,65.07,65.07,True,
+Nitish Kumar Reddy,retained,Sunrisers Hyderabad,False,6.0,All-Rounder,False,False,False,middle,,,,66.01,23.9,44.96,True,
+Pat Cummins,retained,Sunrisers Hyderabad,True,18.0,Bowler,True,True,False,lower,34.52,33.92,,55.62,46.81,46.81,True,
+Praful Hinge,retained,Sunrisers Hyderabad,False,0.3,Bowler,False,False,False,,,,,,49.21,49.21,True,
+Sakib Hussain,retained,Sunrisers Hyderabad,False,0.3,Bowler,False,False,False,,,,,,49.35,49.35,True,
+Salil Arora,retained,Sunrisers Hyderabad,False,1.5,Wicketkeeper,False,False,False,middle,,,,51.51,,51.51,True,
+Shivang Kumar,retained,Sunrisers Hyderabad,False,0.3,Bowler,False,False,False,top,,,,51.48,33.34,33.34,True,
+Smaran Ravichandran,retained,Sunrisers Hyderabad,False,0.3,Batter,False,False,False,,,,,,,,False,no ball-by-ball data
+T. Natarajan,retained,Sunrisers Hyderabad,False,5.0,Bowler,True,False,False,tail,37.19,,,,33.4,33.4,True,

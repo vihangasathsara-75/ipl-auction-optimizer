@@ -3,5 +3,19 @@ __pycache__/
 .venv/
 venv/
 data/raw/
-data/processed/t20i_deliveries_2020_2026.csv
-data/processed/league_deliveries_2020_2026.csv
+results/
+
+# processed data: only the files the notebooks and the dashboard need are committed.
+# the big ball-by-ball files are committed gzipped (.csv.gz), pandas reads them directly.
+data/processed/*
+!data/processed/players_2027.csv
+!data/processed/player_ratings.csv
+!data/processed/predicted_prices_2027.csv
+!data/processed/ipl_2026_auction_ids.csv
+!data/processed/matches_2020_2026.csv
+!data/processed/t20i_matches_2020_2026.csv
+!data/processed/league_matches_2020_2026.csv
+!data/processed/league_match_review.csv
+!data/processed/deliveries_2020_2026.csv.gz
+!data/processed/t20i_deliveries_2020_2026.csv.gz
+!data/processed/league_deliveries_2020_2026.csv.gz
