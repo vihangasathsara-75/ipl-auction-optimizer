@@ -75,6 +75,7 @@ ipl-auction-optimizer/
 │   ├── 01_data_cleaning.ipynb
 │   ├── 02_exploratory_analysis.ipynb
 │   ├── 03_player_ratings.ipynb
+│   ├── 04_price_model.ipynb
 │   └── 04_optimizer_results.ipynb
 ├── src/
 │   ├── data_processing.py
@@ -97,3 +98,8 @@ ipl-auction-optimizer/
 - [ESPNcricinfo IPL 2027 squads](https://www.cricinfo.com/series/ipl-2027-1559293/squads) - roles for 56 retained players that were missing a role.
 - Wikipedia player pages - country for 13 overseas retained players (the "National side" in the info box).
 - [ICC men's T20I team rankings](https://www.icc-cricket.com/rankings/team-rankings/mens/t20i) - used to pick the top 8 teams.
+- 2026 IPL auction results (notebook 04, price model), saved in data/manual/ipl_2026_auction.csv:
+  - [IPL 2026 sold players](https://www.iplt20.com/auction/2026/sold) - sold players with base price, sold price and team.
+  - Wikipedia, [List of 2026 Indian Premier League personnel changes](https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes) - used to check the sold players.
+  - Unsold players list: [Outlook India](https://www.outlookindia.com/sports/cricket/indian-premier-league-2026-mini-auction-sold-unsold-players-list), checked against [Wisden](https://www.wisden.com/series/ipl-2026/cricket-news/ipl-2026-auction-complete-list-of-players-unsold) and [The Economic Times](https://economictimes.indiatimes.com/news/new-updates/ipl-auction-2026-players-list-check-full-team-wise-sold-and-unsold-players-list-with-price/articleshow/126031646.cms).
+  - [Official TATA IPL 2026 auction list (PDF)](https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf) - country, role and reserve price.
